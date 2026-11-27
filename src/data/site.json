@@ -1,10 +1,11 @@
 {
-  "_comment": "Single source of truth for cross-page facts. HANDOFF rule 1: tiers are defined ONCE here; every surface renders from this file. Business facts are frozen — presentation may change, values may not.",
+  "_comment": "Single source of truth for cross-page facts. HANDOFF rule 1: tiers are defined ONCE here; every surface renders from this file. Business facts are owner-decided — presentation may change, values change only when the owner changes them.",
   "brand": {
     "name": "Worth the Drive Golf Studio",
     "shortName": "Worth the Drive",
     "tagline": "Golf Worth The Drive.",
-    "opening": "2026",
+    "opening": "early 2027",
+    "openingLabel": "Early 2027",
     "renderNote": "Interior images are renderings of the studio, which is under construction.",
     "address": {
       "street": "7032 N Main St",
@@ -97,12 +98,12 @@
     }
   ],
   "announcement": {
-    "desktop": "The Studio is under construction in Wawaka — opening 2026",
+    "desktop": "The Studio is under construction in Wawaka — opening early 2027",
     "desktopGold": "Founders Club now forming · 40 spots",
-    "mobile": "Opening 2026",
+    "mobile": "Opening early 2027",
     "mobileGold": "Founders Club forming"
   },
-  "_tiersComment": "FROZEN — HANDOFF rule 1. Exactly the current live memberships page. Do not add priority windows, holds, peak definitions, or new guest fees.",
+  "_tiersComment": "Updated Nov 26 2026 to the owner's membership decisions (Nov 6–21): 30-minute steps with a 2-hour maximum, 3 free guests per booking on every tier at $10 each after that, 8 players per bay, booking windows and active-booking limits per tier, peak = weekdays 5–10 PM plus weekends, buddy/spouse pricing in dollars. The membership system, waiver and agreements must say the same thing — change both together.",
   "tiers": [
     {
       "id": "weekday",
@@ -113,17 +114,18 @@
       "cadence": "/mo",
       "featured": false,
       "defining": [
-        "Weekday access (no 5–9 PM or weekends)",
-        "1-hour tee times",
-        "Up to 3 guests at $10 each",
-        "1 active booking at a time"
+        "Weekdays, midnight to 5 PM — no weekday evenings or weekends",
+        "Book in 30-minute steps, up to 2 hours",
+        "3 free guests per booking, then $10 each",
+        "Book 1 week ahead · 2 active bookings"
       ],
       "benefits": [
-        "Weekday access (no 5–9 PM or weekends)",
-        "1-hour tee times",
-        "2-hour blocks when booking with another Weekday Member",
-        "Up to 3 guests at $10 each",
-        "1 active booking at a time",
+        "Weekdays, midnight to 5 PM — no weekday evenings or weekends",
+        "Book in 30-minute steps, up to 2 hours",
+        "3 free guests per booking, then $10 each (up to 8 players per bay)",
+        "Book up to 1 week ahead",
+        "Up to 2 active bookings at a time",
+        "Add a buddy or spouse — see pricing below",
         "Swing A.I. Trainer included",
         "Priority registration & preferred pricing on league play"
       ]
@@ -137,16 +139,18 @@
       "cadence": "/mo",
       "featured": true,
       "defining": [
-        "24/7 access — any time, any day",
-        "2-hour tee times",
-        "1 guest included; additional guests $10 each",
-        "1 active booking at a time"
+        "Unlimited play off-peak — peak is weekdays 5–10 PM and weekends",
+        "Book in 30-minute steps, up to 2 hours",
+        "3 free guests per booking, then $10 each",
+        "Book 1 week ahead · 2 active bookings"
       ],
       "benefits": [
-        "24/7 access — any time, any day",
-        "2-hour tee times",
-        "1 guest included; additional guests $10 each",
-        "1 active booking at a time",
+        "Unlimited play off-peak (peak is weekdays 5–10 PM and weekends)",
+        "Book in 30-minute steps, up to 2 hours",
+        "3 free guests per booking, then $10 each (up to 8 players per bay)",
+        "Book up to 1 week ahead",
+        "Up to 2 active bookings at a time",
+        "Add a buddy or spouse — see pricing below",
         "Swing A.I. Trainer included",
         "Priority registration & preferred pricing on league play"
       ]
@@ -160,16 +164,18 @@
       "cadence": "/mo",
       "featured": false,
       "defining": [
-        "24/7 access — any time, any day",
-        "3-hour tee times",
-        "Up to 3 guests included",
-        "2 active bookings at a time"
+        "Unlimited play any time — peak hours included",
+        "Book in 30-minute steps, up to 2 hours",
+        "3 free guests per booking, then $10 each",
+        "Book 2 weeks ahead · 4 active bookings"
       ],
       "benefits": [
-        "24/7 access — any time, any day",
-        "3-hour tee times",
-        "Up to 3 guests included",
-        "2 active bookings at a time",
+        "Unlimited play any time — peak hours included",
+        "Book in 30-minute steps, up to 2 hours",
+        "3 free guests per booking, then $10 each (up to 8 players per bay)",
+        "Book up to 2 weeks ahead",
+        "Up to 4 active bookings at a time",
+        "Add a buddy or spouse — see pricing below",
         "Swing A.I. Trainer included",
         "Priority registration & preferred pricing on league play"
       ]
@@ -184,16 +190,17 @@
       "featured": false,
       "gold": false,
       "defining": [
-        "24/7 access for your team",
-        "2–3 named users on the account",
-        "Up to 4 guests per visit",
+        "Full access, any time, for your team",
+        "Two key-access users on the account",
+        "3 free guests per booking, then $10 each",
         "1 private event per year included"
       ],
       "benefits": [
-        "24/7 access for your team",
-        "2–3 named users on the account",
-        "Up to 4 guests per visit",
-        "2 active bookings at a time",
+        "Full access, any time, for your team",
+        "Two key-access users on the account",
+        "Book in 30-minute steps, up to 2 hours",
+        "3 free guests per booking, then $10 each (up to 8 players per bay)",
+        "Booking window and limits set up for your team",
         "1 private event per year included",
         "Swing A.I. Trainer included",
         "Priority registration & preferred pricing on league play"
@@ -202,22 +209,99 @@
   ],
   "membershipNotes": {
     "everyTier": "Every tier: priority registration & preferred pricing on league play",
-    "annual": "Annual plans: 1 month free — or 2 months free paid in full",
+    "annual": "12-month plans: about 1 month free — or 2 months free paid in full",
     "limits": "Booking limits protect availability for all members.",
     "waitlistNote": "The waitlist records your preferred tier — no payment required."
   },
-  "_foundersComment": "HANDOFF rule 4. Gold appears ONLY here and in the announcement bar founders mention. Counter stays omitted until a real source exists.",
+  "pricing": {
+    "_comment": "Dollar amounts shown in the Membership page pricing tables. Rule (owner, Nov 2026): every recurring price rounds to the nearest $5, halves up. 12-month rate = list x 11/12. Pay in full = 10 months of list. Buddy or spouse add-on = 33% of the regular base price; the pair is split in half and rounded per person, so the total for two is exactly twice each person's charge. Values were generated and checked by script against the owner's check table.",
+    "rows": [
+      {
+        "name": "Weekday Member",
+        "monthly": 100,
+        "commit": 90,
+        "payInFull": 1000,
+        "buddy": {
+          "monthly": {
+            "addon": 30,
+            "total": 130,
+            "each": 65
+          },
+          "commit": {
+            "addon": 30,
+            "total": 120,
+            "each": 60
+          }
+        },
+        "payInFullLabel": "1,000"
+      },
+      {
+        "name": "Full Member",
+        "monthly": 150,
+        "commit": 140,
+        "payInFull": 1500,
+        "buddy": {
+          "monthly": {
+            "addon": 50,
+            "total": 200,
+            "each": 100
+          },
+          "commit": {
+            "addon": 50,
+            "total": 190,
+            "each": 95
+          }
+        },
+        "payInFullLabel": "1,500"
+      },
+      {
+        "name": "Premier Member",
+        "monthly": 200,
+        "commit": 185,
+        "payInFull": 2000,
+        "buddy": {
+          "monthly": {
+            "addon": 70,
+            "total": 270,
+            "each": 135
+          },
+          "commit": {
+            "addon": 65,
+            "total": 250,
+            "each": 125
+          }
+        },
+        "payInFullLabel": "2,000"
+      },
+      {
+        "name": "Corporate Club",
+        "monthly": 400,
+        "commit": 365,
+        "payInFull": 4000,
+        "payInFullLabel": "4,000"
+      }
+    ]
+  },
+  "_foundersComment": "HANDOFF rule 4. Gold appears ONLY here and in the announcement bar founders mention. Counter stays omitted until a real source exists. Founders terms updated Nov 26 2026: $500 one-time, first 40, 25% off the base tier for life, flag, 3 weeks ahead, 6 active bookings.",
   "founders": {
     "pill": "Limited · 40 spots only",
     "spots": 40,
     "fee": 500,
     "_counterNote": "The spots-remaining counter is driven at runtime by /founders.json, not from here. Edit that file to turn it on.",
     "benefits": [
-      "Rate locked for life",
-      "Founding member status",
-      "Priority booking access",
+      "25% off your tier's monthly rate, for life — as long as your membership never lapses",
+      "An embroidered founder flag with your name and the Worth the Drive logo, on the studio wall",
+      "Book up to 3 weeks ahead",
+      "Up to 6 active bookings at a time",
       "Founding member events"
-    ]
+    ],
+    "terms": [
+      "The $500 founding fee is one-time and per person. Founders is limited to the first 40 members.",
+      "The 25% applies to your base tier price (rounded to the nearest $5). It does not apply to the buddy or spouse add-on.",
+      "For a buddy or spouse membership, both people must be Founders to get the Founders rate.",
+      "Your Founders rate stays in place as long as your membership never lapses."
+    ],
+    "leadShort": "Be one of the first 40 founding members. A one-time $500 fee takes 25% off your tier's monthly rate for life, puts your name on a founder flag on the studio wall, and opens your booking window to 3 weeks."
   },
   "_onTourComment": "FROZEN — HANDOFF rule 5.",
   "onTour": {
