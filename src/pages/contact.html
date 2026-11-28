@@ -106,7 +106,7 @@
               <option>Mobile Event Inquiry</option>
               <option>Studio Membership</option>
               <option>Studio Waitlist</option>
-              <option>Founders Club — Reserve Spot</option>
+              <option>Founders Club — Priority List</option>
               <option>Corporate / Sponsorship</option>
               <option>General Question</option>
             </select></label>
@@ -150,10 +150,10 @@
         <p style="font-size:0.9375rem">Hear first about opening dates and membership availability. No payment required.</p>
         <span class="link-arrow">Join the waitlist <svg class="icon icon-sm" aria-hidden="true"><use href="#i-arrow-right"></use></svg></span>
       </a>
-      <a class="card card-light" href="membership.html#founders" style="text-decoration:none;display:grid;gap:12px;align-content:start">
+      <a class="card card-light" href="founders.html" style="text-decoration:none;display:grid;gap:12px;align-content:start">
         <svg class="icon icon-lg icon-green" aria-hidden="true"><use href="#i-flag"></use></svg>
         <h3 class="h4">Founders Club</h3>
-        <p style="font-size:0.9375rem">{{ founders.spots }} spots, a one-time ${{ founders.fee }} fee, and 25% off your monthly rate for life.</p>
+        <p style="font-size:0.9375rem">Only {{ offer.founders.cap }} founding memberships: fixed lifetime rates from {{ offer.founders.fromMonthly }} a month and a one-time {{ offer.founders.fee }} founding fee.</p>
         <span class="link-arrow">Reserve a spot <svg class="icon icon-sm" aria-hidden="true"><use href="#i-arrow-right"></use></svg></span>
       </a>
     </div>

@@ -121,12 +121,12 @@
       <div class="feature">
         <svg class="icon icon-lg icon-green" aria-hidden="true"><use href="#i-flag"></use></svg>
         <h3>League play</h3>
-        <p>League play and select events run on the Studio calendar. Members get priority registration and preferred pricing.</p>
+        <p>League play and select events run on the Studio calendar. Members get member registration and preferred pricing on league entry; Premier members register early.</p>
       </div>
       <div class="feature">
         <svg class="icon icon-lg icon-green" aria-hidden="true"><use href="#i-users"></use></svg>
         <h3>Guest privileges</h3>
-        <p>Bring up to 3 guests free on every booking — $10 each after that, up to 8 players per bay. Access is by invitation — keeping the club private and the bays available.</p>
+        <p>Up to {{ offer.guests.perBay }} complimentary guests per bay on every plan, with no guest fees, and {{ offer.guests.maxPeople }} people per bay at most. Guests come in with a member — keeping the club private and the bays available.</p>
       </div>
       <div class="feature">
         <svg class="icon icon-lg icon-green" aria-hidden="true"><use href="#i-thermometer"></use></svg>
@@ -307,61 +307,68 @@
   </div>
 </section>
 
-<!-- MEMBERSHIP SUMMARY =================================================== -->
+<!-- MEMBERSHIP SUMMARY — every number from offer ========================== -->
 <section class="band band-paper">
   <div class="container">
     <div class="reveal" style="margin-bottom:clamp(32px,4vw,52px)">
       <span class="eyebrow">Membership</span>
-      <h2 class="h2">Choose your tier</h2>
-      <p class="lead" style="margin-top:var(--s3)">Every tier includes studio access, the full course library, and the Swing A.I. Trainer. Four tiers from $100 a month — add a buddy or spouse, or save with a 12-month plan.</p>
+      <h2 class="h2">Choose your membership</h2>
+      <p class="lead" style="margin-top:var(--s3)">The same premium golf on every plan: unlimited repeat play, no hourly fees, the full course library and the Swing A.I. Trainer. Full and Premier are open 24/7. From {{ offer.billing.fromMonthly }} a month.</p>
     </div>
-    <div class="tier-grid reveal" data-swipe="tiers">
-      {{#each tiers}}
+    <div class="tier-grid tier-grid-3 reveal" data-swipe="tiers">
+      {{#each offer.individual}}
       <article class="tier{{#if this.featured}} is-featured{{/if}}">
-        <div class="tier-head">
+        <div class="tier-head"{{#if this.featuredLabel}} data-badge="{{ this.featuredLabel }}"{{/if}}>
           <div class="tier-name">{{ this.name }}</div>
-          <p class="tier-persona">{{ this.persona }}</p>
-          <div class="tier-price"><sup>$</sup>{{ this.price }}<span>{{ this.cadence }}</span></div>
+          <p class="tier-persona">{{ this.copy.persona }}</p>
+          <div class="tier-price">{{ this.monthly }}<span>/mo</span></div>
+          {{#if this.founder}}<p class="tier-founder">Founders: <b>{{ this.founder.monthly }}/mo</b>, fixed for life</p>{{/if}}
         </div>
         <div class="tier-body">
           <ul class="checks">
-            {{#each this.defining}}
-            <li><svg class="icon icon-sm icon-green" aria-hidden="true"><use href="#i-check"></use></svg><span>{{ this }}</span></li>
-            {{/each}}
+            <li><svg class="icon icon-sm icon-green" aria-hidden="true"><use href="#i-clock"></use></svg><span>{{#if this.access.allHours}}Unrestricted 24/7 access{{else}}{{ this.access.short }}{{/if}}</span></li>
+            <li><svg class="icon icon-sm icon-green" aria-hidden="true"><use href="#i-check"></use></svg><span>Tee times up to {{ this.maxLength }}</span></li>
+            <li><svg class="icon icon-sm icon-green" aria-hidden="true"><use href="#i-check"></use></svg><span>{{ this.activeText }} · book {{ this.advance }} ahead</span></li>
           </ul>
         </div>
         <div class="tier-foot">
-          <a class="link-arrow" href="membership.html#{{ this.id }}">Full benefits <svg class="icon icon-sm" aria-hidden="true"><use href="#i-arrow-right"></use></svg></a>
+          <a class="link-arrow" href="membership.html#{{ this.id }}">Full details <svg class="icon icon-sm" aria-hidden="true"><use href="#i-arrow-right"></use></svg></a>
         </div>
       </article>
       {{/each}}
     </div>
-    <div class="swipe-dots" data-swipe-dots="tiers"><span></span><span></span><span></span><span></span></div>
-    <p class="fine" style="margin-top:var(--s4)">{{ membershipNotes.everyTier }} · {{ membershipNotes.annual }} · {{ membershipNotes.limits }} · <a href="membership.html#pricing" style="color:var(--green-deep);font-weight:600">Every price, including buddy &amp; spouse</a></p>
+    <div class="swipe-dots" data-swipe-dots="tiers"><span></span><span></span><span></span></div>
+    <p class="fine" style="margin-top:var(--s4)">12-month commitment: {{ offer.billing.commitFree }} free · 12 months prepaid: {{ offer.billing.pifFree }} free · <a href="membership.html#compare" style="color:var(--green-deep);font-weight:600">Compare every plan</a>, including buddy &amp; spouse and the {{ offer.corporate.name }}</p>
   </div>
 </section>
 
 <!-- FOUNDERS ============================================================= -->
+{{#if foundersSoldOut}}{{else}}
 <section class="band band-footer">
   <div class="container">
     <div class="founders-grid">
       <div class="reveal">
-        <span class="founders-pill">{{ founders.pill }}</span>
-        <h2 class="h2">Founders Club — 25% off. <span class="accent-gold">For life.</span></h2>
-        <p class="lead" style="margin-top:var(--s3)">{{ founders.leadShort }} No payment required now — we'll contact you when memberships open.</p>
+        <span class="founders-pill">Only {{ offer.founders.cap }} will ever be issued</span>
+        <h2 class="h2">Be one of the original {{ offer.founders.cap }}.<br/><span class="accent-gold">{{ offer.founders.discountPercent }} off. Locked in for life.</span></h2>
+        <p class="lead" style="margin-top:var(--s3)">Fixed lifetime rates from {{ offer.founders.fromMonthly }} a month, {{ offer.founders.premier.plan }} for {{ offer.founders.premier.monthly }}, {{ offer.founders.bonusDays }} more days of advance booking and a Founders-only soft opening. A one-time {{ offer.founders.fee }} founding fee applies.</p>
       </div>
       <div class="founders-card reveal" data-delay="1">
-        <ul class="checks">
-          {{#each founders.benefits}}
-          <li><svg class="icon icon-sm icon-gold" aria-hidden="true"><use href="#i-check"></use></svg><span>{{ this }}</span></li>
-          {{/each}}
-        </ul>
-        <a class="btn btn-gold" href="membership.html#founders">{{ ctas.founders.label }}</a>
-        <p class="founders-count" data-founders-count data-founders-total="{{ founders.spots }}" hidden></p>
+        <table class="mini-table">
+          <caption class="sr-only">Founders monthly rates</caption>
+          <thead><tr><th scope="col">Plan</th><th scope="col">Regular</th><th scope="col">Founders</th></tr></thead>
+          <tbody>
+            {{#each offer.founders.plans}}
+            <tr><th scope="row">{{ this.short }}</th><td><s>{{ this.regular }}</s></td><td><b>{{ this.founder }}</b>/mo</td></tr>
+            {{/each}}
+          </tbody>
+        </table>
+        <a class="btn btn-gold" href="{{ foundersCta.href }}" data-founders-cta data-soldout-label="{{ foundersCtaSoldOut.label }}" data-soldout-href="{{ foundersCtaSoldOut.href }}">{{ foundersCta.label }}</a>
+        <p class="founders-count" data-founders-count data-founders-total="{{ offer.founders.cap }}" hidden></p>
       </div>
     </div>
   </div>
 </section>
+{{/if}}
 
 <!-- FAQ ================================================================== -->
 <section class="band band-paper" id="faq">
@@ -385,15 +392,15 @@
       </details>
       <details class="faq-item" open>
         <summary>Can I bring guests?<svg class="icon icon-sm" aria-hidden="true"><use href="#i-plus"></use></svg></summary>
-        <div class="faq-answer"><p>Yes. Every member brings up to 3 guests free on each booking, on every tier. Additional guests are $10 each, up to 8 players per bay counting you.</p></div>
+        <div class="faq-answer"><p>Yes. Every reservation includes up to {{ offer.guests.perBay }} complimentary nonmember guests, on every plan, with no guest fees — and a bay holds {{ offer.guests.maxPeople }} people at most, members and guests together.</p></div>
       </details>
       <details class="faq-item" open>
         <summary>What about league play?<svg class="icon icon-sm" aria-hidden="true"><use href="#i-plus"></use></svg></summary>
-        <div class="faq-answer"><p>League play and select events run on the Studio calendar. Every tier includes priority registration and preferred pricing on league play, and non-members may join select open events.</p></div>
+        <div class="faq-answer"><p>League play and select events run on the Studio calendar. Every membership includes member league registration and preferred member pricing on league entry, Premier members register early, and non-members may join select open events.</p></div>
       </details>
       <details class="faq-item" open>
         <summary>When does it open?<svg class="icon icon-sm" aria-hidden="true"><use href="#i-plus"></use></svg></summary>
-        <div class="faq-answer"><p>The Studio opens in {{ brand.opening }} at {{ brand.address.oneLine }}. Joining the waitlist costs nothing and puts you first in line for opening dates and Founders Club spots.</p></div>
+        <div class="faq-answer"><p>The Studio is targeting {{ brand.opening }} at {{ brand.address.oneLine }}, subject to permits, construction and occupancy approval. The membership waitlist and the Founders Priority List are free; Founders are offered their memberships first.</p></div>
       </details>
     </div>
     <a class="link-arrow" href="membership.html#faq" style="margin-top:var(--s4)">Membership FAQs <svg class="icon icon-sm" aria-hidden="true"><use href="#i-arrow-right"></use></svg></a>
@@ -416,9 +423,10 @@
   <div class="container">
     <div class="reveal stack">
       <h2 class="h2">The club is coming.<br/><span class="accent-dark">The founding class is forming.</span></h2>
-      <p class="lead">Join the waitlist to hear first about opening dates, membership availability and Founders Club spots — no payment required.</p>
+      <p class="lead">Join the Founders Priority List for first access to the {{ offer.founders.cap }} founding memberships, or the membership waitlist for opening news — both free.</p>
       <div class="actions">
-        <a class="btn btn-primary" href="membership.html#waitlist">{{ ctas.primary.label }}</a>
+        <a class="btn btn-primary" href="{{ foundersCta.href }}">{{ foundersCta.label }}</a>
+        <a class="btn btn-ghost" href="membership.html#waitlist">{{ ctas.primary.label }}</a>
         <a class="btn btn-ghost" href="{{ brand.phone.href }}"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-phone"></use></svg> {{ brand.phone.display }}</a>
       </div>
     </div>

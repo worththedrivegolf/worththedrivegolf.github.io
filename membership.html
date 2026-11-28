@@ -20,19 +20,19 @@
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
 <title>Membership | Worth the Drive Golf Studio — Wawaka, Indiana</title>
-<meta name="description" content="Four membership tiers from $100 a month, buddy and spouse pricing, and a 40-spot Founders Club with 25% off for life. Worth the Drive Golf Studio, Wawaka, Indiana."/>
+<meta name="description" content="Weekday, Full and Premier memberships from $100 a month, with Full and Premier open 24/7. Compare every plan, see the Premier Advantage, and join the 40-member Founders Club. Worth the Drive Golf Studio, Wawaka, Indiana."/>
 <link rel="canonical" href="https://worththedrivegolf.com/membership.html"/>
 
 <meta property="og:type" content="website"/>
 <meta property="og:site_name" content="Worth the Drive Golf Studio"/>
 <meta property="og:title" content="Membership | Worth the Drive Golf Studio — Wawaka, Indiana"/>
-<meta property="og:description" content="Four membership tiers from $100 a month, buddy and spouse pricing, and a 40-spot Founders Club with 25% off for life. Worth the Drive Golf Studio, Wawaka, Indiana."/>
+<meta property="og:description" content="Weekday, Full and Premier memberships from $100 a month, with Full and Premier open 24/7. Compare every plan, see the Premier Advantage, and join the 40-member Founders Club. Worth the Drive Golf Studio, Wawaka, Indiana."/>
 <meta property="og:url" content="https://worththedrivegolf.com/membership.html"/>
 <meta property="og:image" content="https://worththedrivegolf.com/images/og-share.jpg"/>
 <meta property="og:locale" content="en_US"/>
 <meta name="twitter:card" content="summary_large_image"/>
 <meta name="twitter:title" content="Membership | Worth the Drive Golf Studio — Wawaka, Indiana"/>
-<meta name="twitter:description" content="Four membership tiers from $100 a month, buddy and spouse pricing, and a 40-spot Founders Club with 25% off for life. Worth the Drive Golf Studio, Wawaka, Indiana."/>
+<meta name="twitter:description" content="Weekday, Full and Premier memberships from $100 a month, with Full and Premier open 24/7. Compare every plan, see the Premier Advantage, and join the 40-member Founders Club. Worth the Drive Golf Studio, Wawaka, Indiana."/>
 <meta name="twitter:image" content="https://worththedrivegolf.com/images/og-share.jpg"/>
 
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
@@ -80,8 +80,8 @@
   <span class="on-desktop">The Studio is under construction in Wawaka — opening early 2027</span>
   <span class="on-mobile">Opening early 2027</span>
   <span class="sep">·</span>
-  <b class="on-desktop">Founders Club now forming · 40 spots</b>
-  <b class="on-mobile">Founders Club forming</b>
+  <b class="on-desktop">Founders Club · Be one of the original 40</b>
+  <b class="on-mobile">Founders Club · 40 only</b>
 </div>
 
 <header class="site-header">
@@ -96,6 +96,8 @@
         <li><a href="studio.html">The Studio</a></li>
         
         <li><a href="membership.html">Membership</a></li>
+        
+        <li><a href="founders.html">Founders Club</a></li>
         
         <li><a href="on-tour.html">On Tour</a></li>
         
@@ -117,9 +119,10 @@
         <span class="lbl-full">Book an Event</span>
         <span class="lbl-short">Book</span>
       </a>
-      <a class="btn btn-sm btn-primary" href="membership.html#waitlist">
-        <span class="lbl-full">Join the Waitlist</span>
-        <span class="lbl-short">Join</span>
+      <!-- The main button follows the Founders launch phase (build.js foundersCta). -->
+      <a class="btn btn-sm btn-primary" href="founders.html#priority-list">
+        <span class="lbl-full">Join the Founders List</span>
+        <span class="lbl-short">Founders</span>
       </a>
       <button class="hamburger" id="menuBtn" aria-expanded="false" aria-controls="mobileMenu" aria-label="Open menu">
         <svg class="icon icon-open" aria-hidden="true"><use href="#i-menu"></use></svg>
@@ -145,6 +148,8 @@
       
       <li><a href="membership.html">Membership</a></li>
       
+      <li><a href="founders.html">Founders Club</a></li>
+      
       <li><a href="on-tour.html">On Tour</a></li>
       
       <li><a href="about.html">About</a></li>
@@ -154,7 +159,8 @@
     </ul>
   </nav>
   <div class="mobile-menu-foot">
-    <a class="btn btn-primary" href="membership.html#waitlist">Join the Waitlist</a>
+    <a class="btn btn-primary" href="founders.html#priority-list">Join the Founders Priority List</a>
+    <a class="btn btn-ghost" href="membership.html#waitlist">Join the Waitlist</a>
     <a class="btn btn-ghost" href="https://book.worththedrivegolf.com">Book an Event</a>
     <a class="btn btn-ghost" href="tel:8444653983">
       <svg class="icon icon-sm" aria-hidden="true"><use href="#i-phone"></use></svg>
@@ -170,300 +176,689 @@
   <div class="container">
     <div class="reveal">
       <span class="eyebrow">Membership</span>
-      <h1 class="h1">Choose your tier.</h1>
-      <p class="lead" style="margin-top:var(--s3)">Every tier includes studio access, the full course library, and the Swing A.I. Trainer. Four tiers from $100 a month — add a buddy or spouse, or save with a 12-month plan.</p>
+      <h1 class="h1">Choose your membership.</h1>
+      <p class="lead" style="margin-top:var(--s3)">Every membership includes the same premium golf: unlimited repeat play, no hourly simulator fees, 3 complimentary guests per bay, the full course library and your own golf statistics. Plans differ in when you play and how much time you can reserve ahead. From $100 a month.</p>
       <div class="actions" style="margin-top:var(--s4)">
-        <a class="btn btn-primary" href="#waitlist">Join the Waitlist</a>
-        <a class="btn btn-ghost" href="#founders" data-preselect-interest="Founders Club">Reserve a Founders Spot</a>
+        <a class="btn btn-primary" href="#compare">Compare Memberships</a>
+        <a class="btn btn-ghost" href="founders.html">Founders Club — 25% off for life</a>
       </div>
     </div>
   </div>
 </section>
 
-<!-- TIERS — rendered from the single source of truth ===================== -->
-<section class="band band-paper" id="tiers">
+<nav class="subnav" data-scrollspy aria-label="On this page">
+  <div class="subnav-inner">
+    <a href="#plans">Plans</a>
+    <a href="#compare">Compare</a>
+    <a href="#premier-advantage">Premier Advantage</a>
+    <a href="#founders">Founders</a>
+    <a href="#corporate">Corporate</a>
+    <a href="#household">Buddy &amp; Spouse</a>
+    <a href="#guests">Guests</a>
+    <a href="#faq">FAQ</a>
+  </div>
+</nav>
+
+<!-- PLANS — every number from offer (generated from the members settings) - -->
+<section class="band band-paper" id="plans">
   <div class="container">
-    <div class="reveal" style="margin-bottom:clamp(32px,4vw,52px)">
-      <span class="eyebrow">The Tiers</span>
-      <h2 class="h2">Membership, in full</h2>
-      <p class="lead" style="margin-top:var(--s3)">Full benefits for every tier. Booking limits protect availability for all members.</p>
+    <div class="reveal" style="margin-bottom:clamp(28px,3.4vw,44px)">
+      <span class="eyebrow">The Plans</span>
+      <h2 class="h2">Three ways to play</h2>
+      <p class="lead" style="margin-top:var(--s3)">Full and Premier are open around the clock — evenings, weekends and peak hours included. Weekday is daytime golf at an exceptional value.</p>
     </div>
 
-    <div class="tier-grid reveal" data-swipe="tiers">
-      
-      <article class="tier" id="weekday">
-        <div class="tier-head">
-          <div class="tier-name">Weekday Member</div>
-          <p class="tier-persona">Daytime flexibility, serious value</p>
-          <div class="tier-price"><sup>$</sup>100<span>/mo</span></div>
-        </div>
-        <div class="tier-body">
-          <ul class="checks">
-            
-            <li><svg class="icon icon-sm icon-green" aria-hidden="true"><use href="#i-check"></use></svg><span>Weekdays, midnight to 5 PM — no weekday evenings or weekends</span></li>
-            
-            <li><svg class="icon icon-sm icon-green" aria-hidden="true"><use href="#i-check"></use></svg><span>Book in 30-minute steps, up to 2 hours</span></li>
-            
-            <li><svg class="icon icon-sm icon-green" aria-hidden="true"><use href="#i-check"></use></svg><span>3 free guests per booking, then $10 each (up to 8 players per bay)</span></li>
-            
-            <li><svg class="icon icon-sm icon-green" aria-hidden="true"><use href="#i-check"></use></svg><span>Book up to 1 week ahead</span></li>
-            
-            <li><svg class="icon icon-sm icon-green" aria-hidden="true"><use href="#i-check"></use></svg><span>Up to 2 active bookings at a time</span></li>
-            
-            <li><svg class="icon icon-sm icon-green" aria-hidden="true"><use href="#i-check"></use></svg><span>Add a buddy or spouse — see pricing below</span></li>
-            
-            <li><svg class="icon icon-sm icon-green" aria-hidden="true"><use href="#i-check"></use></svg><span>Swing A.I. Trainer included</span></li>
-            
-            <li><svg class="icon icon-sm icon-green" aria-hidden="true"><use href="#i-check"></use></svg><span>Priority registration &amp; preferred pricing on league play</span></li>
-            
-          </ul>
-        </div>
-        <div class="tier-foot">
-          <a class="btn btn-primary btn-sm" href="#waitlist" data-preselect-tier="Weekday Member" style="width:100%">Reserve this tier</a>
-        </div>
-      </article>
-      
-      <article class="tier is-featured" id="full">
-        <div class="tier-head">
-          <div class="tier-name">Full Member</div>
-          <p class="tier-persona">The club, any hour</p>
-          <div class="tier-price"><sup>$</sup>150<span>/mo</span></div>
-        </div>
-        <div class="tier-body">
-          <ul class="checks">
-            
-            <li><svg class="icon icon-sm icon-green" aria-hidden="true"><use href="#i-check"></use></svg><span>Unlimited play off-peak (peak is weekdays 5–10 PM and weekends)</span></li>
-            
-            <li><svg class="icon icon-sm icon-green" aria-hidden="true"><use href="#i-check"></use></svg><span>Book in 30-minute steps, up to 2 hours</span></li>
-            
-            <li><svg class="icon icon-sm icon-green" aria-hidden="true"><use href="#i-check"></use></svg><span>3 free guests per booking, then $10 each (up to 8 players per bay)</span></li>
-            
-            <li><svg class="icon icon-sm icon-green" aria-hidden="true"><use href="#i-check"></use></svg><span>Book up to 1 week ahead</span></li>
-            
-            <li><svg class="icon icon-sm icon-green" aria-hidden="true"><use href="#i-check"></use></svg><span>Up to 2 active bookings at a time</span></li>
-            
-            <li><svg class="icon icon-sm icon-green" aria-hidden="true"><use href="#i-check"></use></svg><span>Add a buddy or spouse — see pricing below</span></li>
-            
-            <li><svg class="icon icon-sm icon-green" aria-hidden="true"><use href="#i-check"></use></svg><span>Swing A.I. Trainer included</span></li>
-            
-            <li><svg class="icon icon-sm icon-green" aria-hidden="true"><use href="#i-check"></use></svg><span>Priority registration &amp; preferred pricing on league play</span></li>
-            
-          </ul>
-        </div>
-        <div class="tier-foot">
-          <a class="btn btn-primary btn-sm" href="#waitlist" data-preselect-tier="Full Member" style="width:100%">Reserve this tier</a>
-        </div>
-      </article>
-      
-      <article class="tier" id="premier">
-        <div class="tier-head">
-          <div class="tier-name">Premier Member</div>
-          <p class="tier-persona">Bring your foursome</p>
-          <div class="tier-price"><sup>$</sup>200<span>/mo</span></div>
-        </div>
-        <div class="tier-body">
-          <ul class="checks">
-            
-            <li><svg class="icon icon-sm icon-green" aria-hidden="true"><use href="#i-check"></use></svg><span>Unlimited play any time — peak hours included</span></li>
-            
-            <li><svg class="icon icon-sm icon-green" aria-hidden="true"><use href="#i-check"></use></svg><span>Book in 30-minute steps, up to 2 hours</span></li>
-            
-            <li><svg class="icon icon-sm icon-green" aria-hidden="true"><use href="#i-check"></use></svg><span>3 free guests per booking, then $10 each (up to 8 players per bay)</span></li>
-            
-            <li><svg class="icon icon-sm icon-green" aria-hidden="true"><use href="#i-check"></use></svg><span>Book up to 2 weeks ahead</span></li>
-            
-            <li><svg class="icon icon-sm icon-green" aria-hidden="true"><use href="#i-check"></use></svg><span>Up to 4 active bookings at a time</span></li>
-            
-            <li><svg class="icon icon-sm icon-green" aria-hidden="true"><use href="#i-check"></use></svg><span>Add a buddy or spouse — see pricing below</span></li>
-            
-            <li><svg class="icon icon-sm icon-green" aria-hidden="true"><use href="#i-check"></use></svg><span>Swing A.I. Trainer included</span></li>
-            
-            <li><svg class="icon icon-sm icon-green" aria-hidden="true"><use href="#i-check"></use></svg><span>Priority registration &amp; preferred pricing on league play</span></li>
-            
-          </ul>
-        </div>
-        <div class="tier-foot">
-          <a class="btn btn-primary btn-sm" href="#waitlist" data-preselect-tier="Premier Member" style="width:100%">Reserve this tier</a>
-        </div>
-      </article>
-      
-      <article class="tier" id="corporate">
-        <div class="tier-head">
-          <div class="tier-name">Corporate Club</div>
-          <p class="tier-persona">Your team&#39;s fourth place</p>
-          <div class="tier-price"><sup>$</sup>400<span>/mo</span></div>
-        </div>
-        <div class="tier-body">
-          <ul class="checks">
-            
-            <li><svg class="icon icon-sm icon-green" aria-hidden="true"><use href="#i-check"></use></svg><span>Full access, any time, for your team</span></li>
-            
-            <li><svg class="icon icon-sm icon-green" aria-hidden="true"><use href="#i-check"></use></svg><span>Two key-access users on the account</span></li>
-            
-            <li><svg class="icon icon-sm icon-green" aria-hidden="true"><use href="#i-check"></use></svg><span>Book in 30-minute steps, up to 2 hours</span></li>
-            
-            <li><svg class="icon icon-sm icon-green" aria-hidden="true"><use href="#i-check"></use></svg><span>3 free guests per booking, then $10 each (up to 8 players per bay)</span></li>
-            
-            <li><svg class="icon icon-sm icon-green" aria-hidden="true"><use href="#i-check"></use></svg><span>Booking window and limits set up for your team</span></li>
-            
-            <li><svg class="icon icon-sm icon-green" aria-hidden="true"><use href="#i-check"></use></svg><span>1 private event per year included</span></li>
-            
-            <li><svg class="icon icon-sm icon-green" aria-hidden="true"><use href="#i-check"></use></svg><span>Swing A.I. Trainer included</span></li>
-            
-            <li><svg class="icon icon-sm icon-green" aria-hidden="true"><use href="#i-check"></use></svg><span>Priority registration &amp; preferred pricing on league play</span></li>
-            
-          </ul>
-        </div>
-        <div class="tier-foot">
-          <a class="btn btn-primary btn-sm" href="#waitlist" data-preselect-tier="Corporate Club" style="width:100%">Reserve this tier</a>
-        </div>
-      </article>
-      
-    </div>
-    <div class="swipe-dots" data-swipe-dots="tiers"><span></span><span></span><span></span><span></span></div>
+    <div class="plans" data-plans data-mode="monthly">
+      <div class="plan-toggle reveal" role="group" aria-label="How you pay">
+        <button type="button" data-mode-btn="monthly" aria-pressed="true">Month to month</button>
+        <button type="button" data-mode-btn="commit" aria-pressed="false">12-month commitment<small>1 month free</small></button>
+        <button type="button" data-mode-btn="pif" aria-pressed="false">12 months prepaid<small>2 months free</small></button>
+      </div>
 
-    <div class="grid grid-2" style="margin-top:clamp(36px,4vw,56px)">
-      <div class="card card-light reveal">
-        <h3 class="h4" style="margin-bottom:10px">League play &amp; events</h3>
-        <p style="font-size:0.9375rem">League play and select events may be offered separately, with members receiving preferred pricing and priority registration. Non-members may participate in select open events.</p>
+      <div class="tier-grid tier-grid-3 reveal" data-swipe="plans">
+        
+        <article class="tier" id="weekday">
+          <div class="tier-head">
+            <div class="tier-name">Weekday Member</div>
+            <p class="tier-persona">Daytime practice and weekday golf at an exceptional value.</p>
+            <div class="pm pm-monthly">
+              <div class="tier-price">$100<span>/mo</span></div>
+              <p class="pm-sub">Month to month</p>
+            </div>
+            <div class="pm pm-commit">
+              <div class="tier-price">$1,100<span>/12 months</span></div>
+              <p class="pm-sub">12-month commitment · 11 payments of $91.67, then $91.63</p>
+            </div>
+            <div class="pm pm-pif">
+              <div class="tier-price">$1,000<span>/year</span></div>
+              <p class="pm-sub">12 months prepaid · about $83.33 a month</p>
+            </div>
+            <p class="tier-founder">Founders: <b>$75/mo</b>, fixed for life</p>
+          </div>
+          <div class="tier-body">
+            <ul class="checks">
+              <li><svg class="icon icon-sm icon-green" aria-hidden="true"><use href="#i-clock"></use></svg><span><b>Monday to Friday, midnight to 5 PM, no weekends</b></span></li>
+              <li><svg class="icon icon-sm icon-green" aria-hidden="true"><use href="#i-check"></use></svg><span>Tee times up to <b>2 hours</b></span></li>
+              <li><svg class="icon icon-sm icon-green" aria-hidden="true"><use href="#i-check"></use></svg><span>1 active reservation · book <b>7 days</b> ahead</span></li>
+              <li><svg class="icon icon-sm icon-green" aria-hidden="true"><use href="#i-check"></use></svg><span>Up to 2 reserved hours at a time</span></li>
+              <li><svg class="icon icon-sm icon-green" aria-hidden="true"><use href="#i-users"></use></svg><span>3 complimentary guests per bay · 6 people max</span></li>
+              
+              <li><svg class="icon icon-sm icon-green" aria-hidden="true"><use href="#i-check"></use></svg><span>Unlimited repeat play · no hourly fees</span></li>
+              <li><svg class="icon icon-sm icon-green" aria-hidden="true"><use href="#i-check"></use></svg><span>Buddy or spouse add-on available</span></li>
+            </ul>
+          </div>
+          <div class="tier-foot">
+            
+            <a class="btn btn-primary btn-sm" href="#waitlist" data-preselect-tier="Weekday Member" style="width:100%">Join the waitlist</a>
+            
+          </div>
+        </article>
+        
+        <article class="tier" id="full">
+          <div class="tier-head">
+            <div class="tier-name">Full Member</div>
+            <p class="tier-persona">Golf on your schedule, day or night, seven days a week.</p>
+            <div class="pm pm-monthly">
+              <div class="tier-price">$150<span>/mo</span></div>
+              <p class="pm-sub">Month to month</p>
+            </div>
+            <div class="pm pm-commit">
+              <div class="tier-price">$1,650<span>/12 months</span></div>
+              <p class="pm-sub">12-month commitment · 12 payments of $137.50</p>
+            </div>
+            <div class="pm pm-pif">
+              <div class="tier-price">$1,500<span>/year</span></div>
+              <p class="pm-sub">12 months prepaid · about $125 a month</p>
+            </div>
+            <p class="tier-founder">Founders: <b>$112.50/mo</b>, fixed for life</p>
+          </div>
+          <div class="tier-body">
+            <ul class="checks">
+              <li><svg class="icon icon-sm icon-green" aria-hidden="true"><use href="#i-clock"></use></svg><span><b>Unrestricted 24/7 access</b> — evenings, weekends and peak hours</span></li>
+              <li><svg class="icon icon-sm icon-green" aria-hidden="true"><use href="#i-check"></use></svg><span>Tee times up to <b>3 hours</b></span></li>
+              <li><svg class="icon icon-sm icon-green" aria-hidden="true"><use href="#i-check"></use></svg><span>1 active reservation · book <b>7 days</b> ahead</span></li>
+              <li><svg class="icon icon-sm icon-green" aria-hidden="true"><use href="#i-check"></use></svg><span>Up to 3 reserved hours at a time</span></li>
+              <li><svg class="icon icon-sm icon-green" aria-hidden="true"><use href="#i-users"></use></svg><span>3 complimentary guests per bay · 6 people max</span></li>
+              
+              <li><svg class="icon icon-sm icon-green" aria-hidden="true"><use href="#i-check"></use></svg><span>Unlimited repeat play · no hourly fees</span></li>
+              <li><svg class="icon icon-sm icon-green" aria-hidden="true"><use href="#i-check"></use></svg><span>Buddy or spouse add-on available</span></li>
+            </ul>
+          </div>
+          <div class="tier-foot">
+            
+            <a class="btn btn-primary btn-sm" href="#waitlist" data-preselect-tier="Full Member" style="width:100%">Join the waitlist</a>
+            
+          </div>
+        </article>
+        
+        <article class="tier is-featured" id="premier">
+          <div class="tier-head" data-badge="Recommended">
+            <div class="tier-name">Premier Member</div>
+            <p class="tier-persona">Maximum flexibility, longer rounds and priority reservations. The ultimate private golf club experience.</p>
+            <div class="pm pm-monthly">
+              <div class="tier-price">$200<span>/mo</span></div>
+              <p class="pm-sub">Month to month</p>
+            </div>
+            <div class="pm pm-commit">
+              <div class="tier-price">$2,200<span>/12 months</span></div>
+              <p class="pm-sub">12-month commitment · 11 payments of $183.33, then $183.37</p>
+            </div>
+            <div class="pm pm-pif">
+              <div class="tier-price">$2,000<span>/year</span></div>
+              <p class="pm-sub">12 months prepaid · about $166.67 a month</p>
+            </div>
+            <p class="tier-founder">Founders: <b>$150/mo</b>, fixed for life</p>
+          </div>
+          <div class="tier-body">
+            <ul class="checks">
+              <li><svg class="icon icon-sm icon-green" aria-hidden="true"><use href="#i-clock"></use></svg><span><b>Unrestricted 24/7 access</b> — evenings, weekends and peak hours</span></li>
+              <li><svg class="icon icon-sm icon-green" aria-hidden="true"><use href="#i-check"></use></svg><span>Tee times up to <b>4 hours</b></span></li>
+              <li><svg class="icon icon-sm icon-green" aria-hidden="true"><use href="#i-check"></use></svg><span>2 active reservations · book <b>14 days</b> ahead</span></li>
+              <li><svg class="icon icon-sm icon-green" aria-hidden="true"><use href="#i-check"></use></svg><span>Up to 8 reserved hours at a time</span></li>
+              <li><svg class="icon icon-sm icon-green" aria-hidden="true"><use href="#i-users"></use></svg><span>3 complimentary guests per bay · 6 people max</span></li>
+              <li><svg class="icon icon-sm icon-green" aria-hidden="true"><use href="#i-flag"></use></svg><span>Early league registration and priority event registration</span></li>
+              <li><svg class="icon icon-sm icon-green" aria-hidden="true"><use href="#i-check"></use></svg><span>Unlimited repeat play · no hourly fees</span></li>
+              <li><svg class="icon icon-sm icon-green" aria-hidden="true"><use href="#i-check"></use></svg><span>Buddy or spouse add-on available</span></li>
+            </ul>
+          </div>
+          <div class="tier-foot">
+            
+            <a class="btn btn-primary btn-sm" href="#waitlist" data-preselect-tier="Premier Member" style="width:100%">Join the waitlist</a>
+            
+          </div>
+        </article>
+        
+      </div>
+      <div class="swipe-dots" data-swipe-dots="plans"><span></span><span></span><span></span></div>
+      <p class="fine plans-nojs">12-month commitment: one month free, billed monthly. 12 months prepaid: two months free, paid once. Every amount is in the comparison below.</p>
+    </div>
+
+    <p class="fine" style="margin-top:var(--s3)">Looking for a company membership? See the <a href="#corporate" style="color:var(--green-deep);font-weight:600">Corporate Club</a>. Two people in one household? See <a href="#household" style="color:var(--green-deep);font-weight:600">buddy &amp; spouse</a>.</p>
+  </div>
+</section>
+
+<!-- COMPARE MEMBERSHIPS ================================================== -->
+<section class="band band-paper-alt" id="compare">
+  <div class="container">
+    <div class="reveal" style="margin-bottom:clamp(28px,3.4vw,44px)">
+      <span class="eyebrow">Compare Memberships</span>
+      <h2 class="h2">Every plan, side by side</h2>
+      <p class="lead" style="margin-top:var(--s3)">The same premium golf experience on every plan. What changes is when you play, how long you book and how far ahead.</p>
+    </div>
+
+    <div class="cmp-wrap reveal">
+      <table class="cmp">
+        <caption class="sr-only">Weekday, Full and Premier memberships compared</caption>
+        <thead>
+          <tr>
+            <th scope="col"><span class="sr-only">Benefit</span></th>
+            
+            <th scope="col" class="">Weekday</th>
+            
+            <th scope="col" class="">Full</th>
+            
+            <th scope="col" class="is-featured">Premier<small>Recommended</small></th>
+            
+          </tr>
+        </thead>
+        <tbody>
+          
+          
+          <tr class="cmp-group"><th scope="colgroup" colspan="4">Price</th></tr>
+          
+          
+          
+          <tr>
+            <th scope="row">Monthly</th>
+            
+            <td class="cmp-text">$100</td>
+            
+            <td class="cmp-text">$150</td>
+            
+            <td class="cmp-text is-featured">$200</td>
+            
+          </tr>
+          
+          
+          
+          <tr class="is-gold">
+            <th scope="row">Founders monthly<small>fixed for life</small></th>
+            
+            <td class="cmp-text">$75</td>
+            
+            <td class="cmp-text">$112.50</td>
+            
+            <td class="cmp-text is-featured">$150</td>
+            
+          </tr>
+          
+          
+          
+          <tr>
+            <th scope="row">12-month commitment<small>billed monthly, 1 month free</small></th>
+            
+            <td class="cmp-text">$1,100</td>
+            
+            <td class="cmp-text">$1,650</td>
+            
+            <td class="cmp-text is-featured">$2,200</td>
+            
+          </tr>
+          
+          
+          
+          <tr>
+            <th scope="row">12 months prepaid<small>2 months free</small></th>
+            
+            <td class="cmp-text">$1,000</td>
+            
+            <td class="cmp-text">$1,500</td>
+            
+            <td class="cmp-text is-featured">$2,000</td>
+            
+          </tr>
+          
+          
+          
+          <tr class="cmp-group"><th scope="colgroup" colspan="4">Access and reservations</th></tr>
+          
+          
+          
+          <tr>
+            <th scope="row">Facility access</th>
+            
+            <td class="cmp-text">Weekdays until 5 PM</td>
+            
+            <td class="cmp-text">24/7</td>
+            
+            <td class="cmp-text is-featured">24/7</td>
+            
+          </tr>
+          
+          
+          
+          <tr>
+            <th scope="row">Longest tee time</th>
+            
+            <td class="cmp-text">2 hours</td>
+            
+            <td class="cmp-text">3 hours</td>
+            
+            <td class="cmp-text is-featured">4 hours</td>
+            
+          </tr>
+          
+          
+          
+          <tr>
+            <th scope="row">Active reservations</th>
+            
+            <td class="cmp-text">1</td>
+            
+            <td class="cmp-text">1</td>
+            
+            <td class="cmp-text is-featured">2</td>
+            
+          </tr>
+          
+          
+          
+          <tr>
+            <th scope="row">Book ahead</th>
+            
+            <td class="cmp-text">7 days</td>
+            
+            <td class="cmp-text">7 days</td>
+            
+            <td class="cmp-text is-featured">14 days</td>
+            
+          </tr>
+          
+          
+          
+          <tr class="is-gold">
+            <th scope="row">Founders book ahead</th>
+            
+            <td class="cmp-text">14 days</td>
+            
+            <td class="cmp-text">14 days</td>
+            
+            <td class="cmp-text is-featured">21 days</td>
+            
+          </tr>
+          
+          
+          
+          <tr>
+            <th scope="row">Reserved hours held at once<small>upcoming reservations, not a playing limit</small></th>
+            
+            <td class="cmp-text">2</td>
+            
+            <td class="cmp-text">3</td>
+            
+            <td class="cmp-text is-featured">8</td>
+            
+          </tr>
+          
+          
+          
+          <tr>
+            <th scope="row">Complimentary guests per bay</th>
+            
+            <td class="cmp-text">3</td>
+            
+            <td class="cmp-text">3</td>
+            
+            <td class="cmp-text is-featured">3</td>
+            
+          </tr>
+          
+          
+          
+          <tr>
+            <th scope="row">Most people per bay<small>members and guests</small></th>
+            
+            <td class="cmp-text">6</td>
+            
+            <td class="cmp-text">6</td>
+            
+            <td class="cmp-text is-featured">6</td>
+            
+          </tr>
+          
+          
+          
+          <tr>
+            <th scope="row">Buddy or spouse add-on</th>
+            
+            <td class="cmp-yes"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-check"></use></svg><span class="sr-only">Yes</span></td>
+            
+            <td class="cmp-yes"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-check"></use></svg><span class="sr-only">Yes</span></td>
+            
+            <td class="cmp-yes is-featured"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-check"></use></svg><span class="sr-only">Yes</span></td>
+            
+          </tr>
+          
+          
+          
+          <tr>
+            <th scope="row">Early league registration</th>
+            
+            <td class="cmp-no"><span aria-hidden="true">—</span><span class="sr-only">No</span></td>
+            
+            <td class="cmp-no"><span aria-hidden="true">—</span><span class="sr-only">No</span></td>
+            
+            <td class="cmp-yes is-featured"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-check"></use></svg><span class="sr-only">Yes</span></td>
+            
+          </tr>
+          
+          
+          
+          <tr>
+            <th scope="row">Priority event registration</th>
+            
+            <td class="cmp-no"><span aria-hidden="true">—</span><span class="sr-only">No</span></td>
+            
+            <td class="cmp-no"><span aria-hidden="true">—</span><span class="sr-only">No</span></td>
+            
+            <td class="cmp-yes is-featured"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-check"></use></svg><span class="sr-only">Yes</span></td>
+            
+          </tr>
+          
+          
+          <tr class="cmp-group"><th scope="colgroup" colspan="4">Included in every membership</th></tr>
+          
+          <tr>
+            <th scope="row">Unlimited repeat play within your plan&#39;s rules</th>
+            <td class="cmp-yes"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-check"></use></svg><span class="sr-only">Yes</span></td><td class="cmp-yes"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-check"></use></svg><span class="sr-only">Yes</span></td><td class="cmp-yes is-featured"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-check"></use></svg><span class="sr-only">Yes</span></td>
+          </tr>
+          
+          <tr>
+            <th scope="row">No hourly simulator fees</th>
+            <td class="cmp-yes"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-check"></use></svg><span class="sr-only">Yes</span></td><td class="cmp-yes"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-check"></use></svg><span class="sr-only">Yes</span></td><td class="cmp-yes is-featured"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-check"></use></svg><span class="sr-only">Yes</span></td>
+          </tr>
+          
+          <tr>
+            <th scope="row">Invite other members to share your reservation</th>
+            <td class="cmp-yes"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-check"></use></svg><span class="sr-only">Yes</span></td><td class="cmp-yes"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-check"></use></svg><span class="sr-only">Yes</span></td><td class="cmp-yes is-featured"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-check"></use></svg><span class="sr-only">Yes</span></td>
+          </tr>
+          
+          <tr>
+            <th scope="row">Full GSPro course library</th>
+            <td class="cmp-yes"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-check"></use></svg><span class="sr-only">Yes</span></td><td class="cmp-yes"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-check"></use></svg><span class="sr-only">Yes</span></td><td class="cmp-yes is-featured"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-check"></use></svg><span class="sr-only">Yes</span></td>
+          </tr>
+          
+          <tr>
+            <th scope="row">Swing A.I. Trainer</th>
+            <td class="cmp-yes"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-check"></use></svg><span class="sr-only">Yes</span></td><td class="cmp-yes"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-check"></use></svg><span class="sr-only">Yes</span></td><td class="cmp-yes is-featured"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-check"></use></svg><span class="sr-only">Yes</span></td>
+          </tr>
+          
+          <tr>
+            <th scope="row">Personal golf statistics</th>
+            <td class="cmp-yes"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-check"></use></svg><span class="sr-only">Yes</span></td><td class="cmp-yes"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-check"></use></svg><span class="sr-only">Yes</span></td><td class="cmp-yes is-featured"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-check"></use></svg><span class="sr-only">Yes</span></td>
+          </tr>
+          
+          <tr>
+            <th scope="row">Shot history and club distances</th>
+            <td class="cmp-yes"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-check"></use></svg><span class="sr-only">Yes</span></td><td class="cmp-yes"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-check"></use></svg><span class="sr-only">Yes</span></td><td class="cmp-yes is-featured"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-check"></use></svg><span class="sr-only">Yes</span></td>
+          </tr>
+          
+          <tr>
+            <th scope="row">Shot dispersion and performance analytics</th>
+            <td class="cmp-yes"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-check"></use></svg><span class="sr-only">Yes</span></td><td class="cmp-yes"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-check"></use></svg><span class="sr-only">Yes</span></td><td class="cmp-yes is-featured"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-check"></use></svg><span class="sr-only">Yes</span></td>
+          </tr>
+          
+          <tr>
+            <th scope="row">Preferred member league pricing</th>
+            <td class="cmp-yes"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-check"></use></svg><span class="sr-only">Yes</span></td><td class="cmp-yes"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-check"></use></svg><span class="sr-only">Yes</span></td><td class="cmp-yes is-featured"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-check"></use></svg><span class="sr-only">Yes</span></td>
+          </tr>
+          
+          <tr>
+            <th scope="row">Member league registration</th>
+            <td class="cmp-yes"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-check"></use></svg><span class="sr-only">Yes</span></td><td class="cmp-yes"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-check"></use></svg><span class="sr-only">Yes</span></td><td class="cmp-yes is-featured"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-check"></use></svg><span class="sr-only">Yes</span></td>
+          </tr>
+          
+          <tr>
+            <th scope="row">Member lounge</th>
+            <td class="cmp-yes"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-check"></use></svg><span class="sr-only">Yes</span></td><td class="cmp-yes"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-check"></use></svg><span class="sr-only">Yes</span></td><td class="cmp-yes is-featured"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-check"></use></svg><span class="sr-only">Yes</span></td>
+          </tr>
+          
+          <tr>
+            <th scope="row">Mezzanine putting green</th>
+            <td class="cmp-yes"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-check"></use></svg><span class="sr-only">Yes</span></td><td class="cmp-yes"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-check"></use></svg><span class="sr-only">Yes</span></td><td class="cmp-yes is-featured"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-check"></use></svg><span class="sr-only">Yes</span></td>
+          </tr>
+          
+        </tbody>
+      </table>
+    </div>
+
+    <ul class="cmp-notes reveal">
+      
+      <li>All reservations are subject to availability and your plan&#39;s rules.</li>
+      
+      <li>Reserved hours are the upcoming reservations you hold at one time, not a weekly or monthly playing limit. When a reservation ends, its time is free to book again.</li>
+      
+      <li>Complimentary guests are per bay, not per member: more members on a reservation never add more guests.</li>
+      
+      <li>The most people in a bay counts everyone: members, guests and spectators. A lower legal or safety limit always wins.</li>
+      
+    </ul>
+  </div>
+</section>
+
+<!-- THE PREMIER ADVANTAGE ================================================= -->
+<section class="band band-navy" id="premier-advantage">
+  <div class="container">
+    <div class="split reveal" style="align-items:end;margin-bottom:clamp(32px,4vw,56px)">
+      <div>
+        <span class="eyebrow">The Premier Advantage</span>
+        <h2 class="h2">More golf.<br/><span class="accent-dark">More flexibility.</span></h2>
+      </div>
+      <p class="lead">Every Worth the Drive membership provides the same premium golf experience. Premier gives you more control over when and how often you reserve it — for $50 more a month than Full.</p>
+    </div>
+
+    <div class="adv-grid reveal">
+      <div class="adv"><b>33%</b><span>longer tee times</span><small>4 hours vs 3 hours</small></div>
+      <div class="adv"><b>Twice</b><span>the active reservations</span><small>2 vs 1</small></div>
+      <div class="adv"><b>Twice</b><span>the booking window</span><small>14 days vs 7 days</small></div>
+      <div class="adv"><b>8 vs 3</b><span>reserved hours at a time</span><small>book your whole week</small></div>
+      <div class="adv"><b>Early</b><span>league registration</span><small>first in when leagues open</small></div>
+      <div class="adv"><b>Priority</b><span>event registration</span><small>for designated tournaments and club events</small></div>
+    </div>
+
+    <div class="grid grid-2 reveal" style="margin-top:clamp(28px,3vw,44px)">
+      <div class="card card-dark">
+        <h3 class="h4" style="margin-bottom:8px">Built for frequent golfers and foursomes</h3>
+        <p style="font-size:0.9375rem">Two reservations held at once, four-hour rounds and a two-week window mean your regular game is always on the calendar — and there is room for the foursome that wants a full eighteen. Both reservations can be at peak times.</p>
+      </div>
+      <div class="card card-dark">
+        <h3 class="h4" style="margin-bottom:8px">Even better value on a year</h3>
+        <p style="font-size:0.9375rem">Premier prepaid for 12 months is $2,000 — about $166.67 a month. For Founders, moving from Full to Premier is only <b class="accent-gold">$37.50 more a month</b>, and Premier prepaid is $1,500 for the year ($125 a month), plus the one-time $500 founding fee.</p>
+      </div>
+    </div>
+
+    <div class="actions reveal" style="margin-top:clamp(28px,3vw,40px)">
+      <a class="btn btn-primary" href="#premier">See Premier</a>
+      <a class="btn btn-ghost" href="founders.html">Premier for Founders</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOUNDERS CLUB — gold stays Founders-only (HANDOFF rule 4) ============== -->
+<section class="band band-footer" id="founders">
+  <div class="container">
+    <div class="founders-grid">
+      <div class="reveal">
+        <span class="founders-pill">Only 40 will ever be issued</span>
+        <h2 class="h2">Be one of the original 40.<br/><span class="accent-gold">25% off. Locked in for life.</span></h2>
+        <p class="lead" style="margin-top:var(--s3)">Founding memberships from $75 a month, Premier for $150 — the price of a regular Full membership. Your rate is a fixed dollar amount that never goes up while you stay a member, plus seven extra days of advance booking. A one-time $500 founding fee applies.</p>
+        <div class="actions" style="margin-top:var(--s4)">
+          <a class="btn btn-gold" href="founders.html#priority-list" data-founders-cta data-soldout-label="Founders Club Sold Out — Join the Membership Waitlist" data-soldout-href="membership.html#waitlist">Join the Founders Priority List</a>
+          <a class="btn btn-ghost" href="founders.html">How the Founders Club works</a>
+        </div>
+        <p class="founders-count is-left" data-founders-count data-founders-total="40" hidden></p>
+      </div>
+      <div class="founders-card reveal" data-delay="1">
+        <table class="mini-table">
+          <caption class="sr-only">Founders monthly rates</caption>
+          <thead><tr><th scope="col">Plan</th><th scope="col">Regular</th><th scope="col">Founders</th></tr></thead>
+          <tbody>
+            
+            <tr><th scope="row">Weekday</th><td><s>$100</s></td><td><b>$75</b>/mo</td></tr>
+            
+            <tr><th scope="row">Full</th><td><s>$150</s></td><td><b>$112.50</b>/mo</td></tr>
+            
+            <tr><th scope="row">Premier</th><td><s>$200</s></td><td><b>$150</b>/mo</td></tr>
+            
+          </tbody>
+        </table>
+        <p class="fine" style="margin-top:var(--s2);color:var(--muted-dark)">Free · No payment · No obligation. No regular monthly dues until the studio officially opens.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CORPORATE CLUB ======================================================== -->
+<section class="band band-paper" id="corporate">
+  <div class="container">
+    <div class="split" style="align-items:start">
+      <div class="reveal">
+        <span class="eyebrow">Corporate Club</span>
+        <h2 class="h2">Golf for your team.</h2>
+        <p class="lead" style="margin-top:var(--s3)">Unrestricted 24/7 access for your company&#39;s named users, with one shared set of reservations. A Corporate Club account is its own kind of membership, not an upgrade of an individual plan: it has named users and one shared set of reservations.</p>
+        <div class="actions" style="margin-top:var(--s4)">
+          <a class="btn btn-primary" href="contact.html">Talk to us about Corporate</a>
+        </div>
       </div>
       <div class="card card-light reveal" data-delay="1">
-        <h3 class="h4" style="margin-bottom:10px">12-month savings</h3>
-        <p style="font-size:0.9375rem">12-month plans: about 1 month free — or 2 months free paid in full. <a href="#pricing" style="color:var(--green-deep);font-weight:600">See every price in dollars</a>, including buddy and spouse.</p>
+        <div class="corp-price"><span class="tier-price-dark">$400</span><span>/mo</span></div>
+        <p class="fine" style="margin:4px 0 var(--s3)">or $4,400 on a 12-month commitment · $4,000 prepaid for 12 months</p>
+        <ul class="checks">
+          <li><svg class="icon icon-sm icon-green" aria-hidden="true"><use href="#i-users"></use></svg><span><b>2 named users</b>, each with their own login and door code</span></li>
+          <li><svg class="icon icon-sm icon-green" aria-hidden="true"><use href="#i-clock"></use></svg><span>Unrestricted 24/7 access for your named users</span></li>
+          <li><svg class="icon icon-sm icon-green" aria-hidden="true"><use href="#i-check"></use></svg><span>Tee times up to 4 hours · 2 active reservations, shared by the account</span></li>
+          <li><svg class="icon icon-sm icon-green" aria-hidden="true"><use href="#i-check"></use></svg><span>Book 14 days ahead · up to 8 reserved hours at a time</span></li>
+          <li><svg class="icon icon-sm icon-green" aria-hidden="true"><use href="#i-check"></use></svg><span>One bay at a time for the account</span></li>
+          <li><svg class="icon icon-sm icon-green" aria-hidden="true"><use href="#i-users"></use></svg><span>3 complimentary guests per bay · 6 people max</span></li>
+          
+          <li><svg class="icon icon-sm icon-green" aria-hidden="true"><use href="#i-check"></use></svg><span>One private event per year included</span></li>
+          
+          <li><svg class="icon icon-sm icon-green" aria-hidden="true"><use href="#i-check"></use></svg><span>Each named user has their own login and door code</span></li>
+          
+        </ul>
+        <p class="fine" style="margin-top:var(--s3)">The buddy or spouse add-on and Founders pricing are not offered on the Corporate Club.</p>
       </div>
     </div>
   </div>
 </section>
 
-
-<!-- PRICING, IN DOLLARS ================================================== -->
-<section class="band band-paper-alt" id="pricing">
+<!-- BUDDY & SPOUSE ======================================================== -->
+<section class="band band-paper-alt" id="household">
   <div class="container">
-    <div class="reveal" style="margin-bottom:clamp(32px,4vw,52px)">
-      <span class="eyebrow">Pricing</span>
-      <h2 class="h2">Every price, in dollars</h2>
-      <p class="lead" style="margin-top:var(--s3)">Month to month, a 12-month commitment, or pay for the year up front — plus exactly what a buddy or spouse costs. Prices are per month unless noted, rounded to the nearest $5.</p>
+    <div class="reveal" style="margin-bottom:clamp(28px,3.4vw,44px)">
+      <span class="eyebrow">Buddy &amp; Spouse</span>
+      <h2 class="h2">Two people, one household</h2>
+      <p class="lead" style="margin-top:var(--s3)">Add a buddy or spouse to any individual plan. You share one plan, one set of reservation limits and one bay at a time — and you can always play together. Each of you has your own login and door code, signs your own waiver and pays your own half.</p>
     </div>
 
     <div class="reveal">
-      <h3 class="h4" style="margin-bottom:12px">One member</h3>
-      <p class="fine scroll-hint">Swipe sideways to see every column →</p>
-      <div class="table-wrap">
-        <table class="price-table">
-          <caption class="sr-only">Membership pricing for one member</caption>
-          <thead>
-            <tr>
-              <th scope="col">Tier</th>
-              <th scope="col">Month to month</th>
-              <th scope="col">12-month commitment<small>billed monthly</small></th>
-              <th scope="col">Pay in full<small>12 months, 2 months free</small></th>
-            </tr>
-          </thead>
-          <tbody>
-            
-            <tr>
-              <th scope="row">Weekday Member</th>
-              <td>$100<small>/mo</small></td>
-              <td>$90<small>/mo</small></td>
-              <td>$1,000<small> for the year</small></td>
-            </tr>
-            
-            <tr>
-              <th scope="row">Full Member</th>
-              <td>$150<small>/mo</small></td>
-              <td>$140<small>/mo</small></td>
-              <td>$1,500<small> for the year</small></td>
-            </tr>
-            
-            <tr>
-              <th scope="row">Premier Member</th>
-              <td>$200<small>/mo</small></td>
-              <td>$185<small>/mo</small></td>
-              <td>$2,000<small> for the year</small></td>
-            </tr>
-            
-            <tr>
-              <th scope="row">Corporate Club</th>
-              <td>$400<small>/mo</small></td>
-              <td>$365<small>/mo</small></td>
-              <td>$4,000<small> for the year</small></td>
-            </tr>
-            
-          </tbody>
-        </table>
-      </div>
-    </div>
-
-    <div class="reveal" style="margin-top:clamp(32px,4vw,52px)">
-      <h3 class="h4" style="margin-bottom:12px">Buddy or spouse — two people, one household</h3>
       <p class="fine scroll-hint">Swipe sideways to see every column →</p>
       <div class="table-wrap">
         <table class="price-table price-table-buddy">
-          <caption class="sr-only">Buddy or spouse pricing: the add-on, the total for two people, and what each person pays</caption>
+          <caption class="sr-only">Buddy or spouse pricing for two people</caption>
           <thead>
             <tr>
-              <th scope="col" rowspan="2">Tier</th>
-              <th scope="colgroup" colspan="3" class="group">Month to month</th>
-              <th scope="colgroup" colspan="3" class="group">12-month commitment</th>
-            </tr>
-            <tr>
-              <th scope="col">Add-on</th>
-              <th scope="col">Total for two</th>
-              <th scope="col">Each pays</th>
-              <th scope="col">Add-on</th>
-              <th scope="col">Total for two</th>
-              <th scope="col">Each pays</th>
+              <th scope="col">Plan</th>
+              <th scope="col">Add-on<small>per month</small></th>
+              <th scope="col">Month to month<small>for two · each</small></th>
+              <th scope="col">12-month commitment<small>for two, per month</small></th>
+              <th scope="col">12 months prepaid<small>for two</small></th>
             </tr>
           </thead>
           <tbody>
             
             
             <tr>
-              <th scope="row">Weekday Member</th>
+              <th scope="row">Weekday</th>
               <td>+$30</td>
-              <td>$130</td>
-              <td>$65</td>
-              <td>+$30</td>
-              <td>$120</td>
-              <td>$60</td>
+              <td>$130<small> · $65 each</small></td>
+              <td>$119.17<small> · $1,430 a year</small></td>
+              <td>$1,300</td>
             </tr>
             
             
             
             <tr>
-              <th scope="row">Full Member</th>
+              <th scope="row">Full</th>
               <td>+$50</td>
-              <td>$200</td>
-              <td>$100</td>
-              <td>+$50</td>
-              <td>$190</td>
-              <td>$95</td>
+              <td>$200<small> · $100 each</small></td>
+              <td>$183.33<small> · $2,200 a year</small></td>
+              <td>$2,000</td>
             </tr>
             
             
             
             <tr>
-              <th scope="row">Premier Member</th>
+              <th scope="row">Premier</th>
               <td>+$70</td>
-              <td>$270</td>
-              <td>$135</td>
-              <td>+$65</td>
-              <td>$250</td>
-              <td>$125</td>
-            </tr>
-            
-            
-            
-            <tr>
-              <th scope="row">Corporate Club</th>
-              <td colspan="6" class="na">Buddy add-on not available on this tier</td>
+              <td>$270<small> · $135 each</small></td>
+              <td>$247.50<small> · $2,970 a year</small></td>
+              <td>$2,700</td>
             </tr>
             
             
           </tbody>
         </table>
       </div>
-      <p class="fine" style="margin-top:var(--s2)">The add-on is about a third (33%) of the tier price. Each person pays their own half, signs their own waiver and gets their own door PIN; nothing starts for either of you until both are signed up and paid. One household books one bay at a time. Founders: the 25% comes off the base tier only, never the add-on, and both people must be Founders.</p>
+      <ul class="cmp-notes">
+        <li>The household price is the plan price plus the add-on, split between you; nothing starts for either of you until both of you have signed and paid.</li>
+        <li>You share the plan's active reservations and reserved hours, and one bay at a time. The guest limit is per bay, so a household does not get extra guests.</li>
+        <li>Founders: in a buddy or spouse household both of you must be Founders for the Founders rate — each pays the one-time $500 fee and takes one of the 40 spots. The add-on is never discounted.</li>
+        <li>If one of you leaves, the other keeps full access for 30 days at their half, then goes solo, brings in a new buddy or cancels.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- GUESTS ================================================================ -->
+<section class="band band-paper" id="guests">
+  <div class="container">
+    <div class="split" style="align-items:start">
+      <div class="reveal">
+        <span class="eyebrow">Guests</span>
+        <h2 class="h2">Bring your group.</h2>
+        <p class="lead" style="margin-top:var(--s3)">Every reservation includes up to 3 complimentary nonmember guests — on every plan, with no guest fees. A bay holds 6 people at most, members and guests together.</p>
+        <ul class="checks" style="margin-top:var(--s3)">
+          <li><svg class="icon icon-sm icon-green" aria-hidden="true"><use href="#i-check"></use></svg><span>The guest limit is per bay, not per member: more members on a reservation never add more guests.</span></li>
+          <li><svg class="icon icon-sm icon-green" aria-hidden="true"><use href="#i-check"></use></svg><span>Invite other members to your reservation — they don't count as guests and don't use their own reservations.</span></li>
+          <li><svg class="icon icon-sm icon-green" aria-hidden="true"><use href="#i-check"></use></svg><span>Guests always come in with a member on the reservation, and the member who booked is responsible for them.</span></li>
+          <li><svg class="icon icon-sm icon-green" aria-hidden="true"><use href="#i-check"></use></svg><span>Spectators count toward the 6. No paid extra guests beyond the limit.</span></li>
+        </ul>
+      </div>
+      <div class="reveal" data-delay="1">
+        <div class="table-wrap">
+          <table class="price-table guest-table">
+            <caption class="sr-only">How many guests a reservation can bring, by the number of members on it</caption>
+            <thead><tr><th scope="col">Members on the reservation</th><th scope="col">Nonmember guests</th><th scope="col">Total in the bay</th></tr></thead>
+            <tbody>
+              
+              <tr><th scope="row">1</th><td>3</td><td>4</td></tr>
+              
+              <tr><th scope="row">2</th><td>3</td><td>5</td></tr>
+              
+              <tr><th scope="row">3</th><td>3</td><td>6</td></tr>
+              
+              <tr><th scope="row">4</th><td>2</td><td>6</td></tr>
+              
+              <tr><th scope="row">5</th><td>1</td><td>6</td></tr>
+              
+              <tr><th scope="row">6</th><td>0</td><td>6</td></tr>
+              
+            </tbody>
+          </table>
+        </div>
+        <p class="fine" style="margin-top:var(--s2)">The 6-person limit is the studio's own policy. Any lower limit required by law or safety always applies.</p>
+      </div>
     </div>
   </div>
 </section>
@@ -475,47 +870,19 @@
       <div class="reveal">
         <span class="eyebrow">Sign Up</span>
         <h2 class="h2">Get on the list</h2>
-        <p class="lead" style="margin-top:var(--s3)">Waitlist or Founders Club — one form for both. Tell us which below, and we'll be in touch as The Studio gets closer to opening.</p>
-        <p class="fine" style="margin-top:var(--s3)">The waitlist records your preferred tier — no payment required. A Founders spot is confirmed later, when we contact you.</p>
-
-        <!-- Founders explanation lives here, in the same section as the form,
-             so a founders CTA anywhere on the site is one click to signing up.
-             #founders is on this block, not a separate band. -->
-        <div class="founders-inline" id="founders">
-          <span class="founders-pill">Limited · 40 spots only</span>
-          <h3 class="h4">Founders Club — 25% off. <span class="accent-gold">For life.</span></h3>
-          <p>Be one of the first 40 founding members. A one-time $500 fee takes 25% off your tier's monthly rate for life — Premier at $200 a month, for example, becomes $150. Choose <em>Founders Club</em> in the form and we'll contact you when memberships open.</p>
-          <ul class="checks">
-            
-            <li><svg class="icon icon-sm icon-gold" aria-hidden="true"><use href="#i-check"></use></svg><span>25% off your tier&#39;s monthly rate, for life — as long as your membership never lapses</span></li>
-            
-            <li><svg class="icon icon-sm icon-gold" aria-hidden="true"><use href="#i-check"></use></svg><span>An embroidered founder flag with your name and the Worth the Drive logo, on the studio wall</span></li>
-            
-            <li><svg class="icon icon-sm icon-gold" aria-hidden="true"><use href="#i-check"></use></svg><span>Book up to 3 weeks ahead</span></li>
-            
-            <li><svg class="icon icon-sm icon-gold" aria-hidden="true"><use href="#i-check"></use></svg><span>Up to 6 active bookings at a time</span></li>
-            
-            <li><svg class="icon icon-sm icon-gold" aria-hidden="true"><use href="#i-check"></use></svg><span>Founding member events</span></li>
-            
-          </ul>
-          <ul class="fine-list">
-            
-            <li>The $500 founding fee is one-time and per person. Founders is limited to the first 40 members.</li>
-            
-            <li>The 25% applies to your base tier price (rounded to the nearest $5). It does not apply to the buddy or spouse add-on.</li>
-            
-            <li>For a buddy or spouse membership, both people must be Founders to get the Founders rate.</li>
-            
-            <li>Your Founders rate stays in place as long as your membership never lapses.</li>
-            
-          </ul>
-          <p class="founders-count" data-founders-count data-founders-total="40" hidden></p>
-        </div>
+        <p class="lead" style="margin-top:var(--s3)">The membership waitlist and the Founders Priority List are free. Tell us which below, with the plan you're leaning toward, and we'll be in touch as the studio gets closer to opening.</p>
+        <ul class="fine-list" style="border-top:0;padding-top:0">
+          <li>No payment, no subscription and no obligation. Joining a list does not reserve a founding position.</li>
+          <li>Founders Priority List members are invited first when the presale opens, with a proposed 48-hour head start.</li>
+          <li>Opening is subject to permits, construction and occupancy approval.</li>
+        </ul>
       </div>
 
       <div class="card card-dark reveal" data-delay="1">
         <!-- Mailchimp audience — unchanged from the live site. The hidden
-             honeypot field below is Mailchimp's bot protection: do not remove. -->
+             honeypot field below is Mailchimp's bot protection: do not remove.
+             INTEREST and TIER keep their values; PAYPLAN needs a matching merge
+             field in the Mailchimp audience before this page is published. -->
         <form class="wtd-form"
               action="https://worththedrivegolf.us8.list-manage.com/subscribe/post?u=2ad78f48f86871ac18f97925c&amp;id=ff60f6c0a0&amp;f_id=00596ee1f0"
               method="post" target="_blank">
@@ -536,12 +903,12 @@
           <label class="field">
             <span>What are you signing up for?</span>
             <select name="INTEREST" data-interest>
-              <option value="Studio waitlist">Studio waitlist — updates on opening</option>
-              <option value="Founders Club">Founders Club — reserve a founding spot</option>
+              <option value="Studio waitlist">Membership waitlist — updates on opening</option>
+              <option value="Founders Club">Founders Priority List — first access to the presale</option>
             </select>
           </label>
           <label class="field">
-            <span>Preferred tier <em>(optional)</em></span>
+            <span>Preferred plan <em>(optional)</em></span>
             <select name="TIER">
               <option value="">No preference yet</option>
               
@@ -555,11 +922,20 @@
               
             </select>
           </label>
+          <label class="field">
+            <span>How would you like to pay? <em>(optional)</em></span>
+            <select name="PAYPLAN">
+              <option value="">Not sure yet</option>
+              <option value="Monthly">Month to month</option>
+              <option value="12-month commitment">12-month commitment, billed monthly</option>
+              <option value="12 months prepaid">12 months prepaid</option>
+            </select>
+          </label>
           <div style="position:absolute;left:-5000px" aria-hidden="true">
             <input type="text" name="b_2ad78f48f86871ac18f97925c_ff60f6c0a0" tabindex="-1" value=""/>
           </div>
           <button type="submit" class="btn btn-primary" data-submit-label style="width:100%;margin-top:var(--s2)">Join the Waitlist</button>
-          <p class="fine" style="margin-top:var(--s2)">No payment required · We'll contact you when memberships open</p>
+          <p class="fine" style="margin-top:var(--s2)">Free · No payment · By joining you agree to receive emails from Worth the Drive about the studio, membership and the Founders Club. Unsubscribe at any time.</p>
         </form>
       </div>
     </div>
@@ -577,52 +953,47 @@
     <div class="faq-grid reveal">
       <details class="faq-item" open>
         <summary>When do memberships open?<svg class="icon icon-sm" aria-hidden="true"><use href="#i-plus"></use></svg></summary>
-        <div class="faq-answer"><p>The Studio opens in early 2027. Joining the waitlist costs nothing and puts you first in line for opening dates, membership availability and Founders Club spots — we'll contact you when memberships open.</p></div>
+        <div class="faq-answer"><p>The studio is under construction in Wawaka and is targeting early 2027, subject to permits, construction and occupancy approval. Join the waitlist or the Founders Priority List for free and we'll contact you as dates firm up. Founders are offered their memberships first, in a presale once the permits are approved.</p></div>
       </details>
 
       <details class="faq-item" open>
-        <summary>What does every tier include?<svg class="icon icon-sm" aria-hidden="true"><use href="#i-plus"></use></svg></summary>
-        <div class="faq-answer"><p>Studio access, the full GSPro course library, the Swing A.I. Trainer, and priority registration with preferred pricing on league play. Tiers differ in when you can play, how far ahead you can book, and how many bookings you can hold at once.</p></div>
+        <summary>What does every membership include?<svg class="icon icon-sm" aria-hidden="true"><use href="#i-plus"></use></svg></summary>
+        <div class="faq-answer"><p>The same golf on every plan: unlimited repeat reservations within your plan's rules, no hourly simulator fees, 3 complimentary guests per bay, the full GSPro course library, the Swing A.I. Trainer, your golf statistics, shot history and club distances, the member lounge, the mezzanine putting green, and member pricing and registration for leagues.</p></div>
       </details>
 
       <details class="faq-item" open>
-        <summary>How long can I book, and how many people fit in a bay?<svg class="icon icon-sm" aria-hidden="true"><use href="#i-plus"></use></svg></summary>
-        <div class="faq-answer"><p>Bookings run in 30-minute steps, up to 2 hours at a time, on every tier. A bay holds up to 8 players, counting you and your guests.</p></div>
+        <summary>Is the Full membership limited to off-peak hours?<svg class="icon icon-sm" aria-hidden="true"><use href="#i-plus"></use></svg></summary>
+        <div class="faq-answer"><p>No. Full and Premier members have unrestricted 24/7 access — evenings, weekends and peak hours included. Weekday membership covers Monday to Friday, midnight to 5 PM.</p></div>
+      </details>
+
+      <details class="faq-item" open>
+        <summary>How long can I book, and how far ahead?<svg class="icon icon-sm" aria-hidden="true"><use href="#i-plus"></use></svg></summary>
+        <div class="faq-answer"><p>Tee times are booked in steps of 30 minutes, from 1 hour. Weekday tee times are up to 2 hours, Full up to 3 hours and Premier up to 4 hours. Weekday and Full book 7 days ahead with one active reservation; Premier books 14 days ahead with two. Founders get seven more days on their plan's window.</p></div>
+      </details>
+
+      <details class="faq-item" open>
+        <summary>What are "reserved hours"?<svg class="icon icon-sm" aria-hidden="true"><use href="#i-plus"></use></svg></summary>
+        <div class="faq-answer"><p>The total length of the upcoming reservations you hold at one time — 2 hours on Weekday, 3 on Full and 8 on Premier. It is not a weekly or monthly limit: as soon as a reservation ends, its time is free to book again. There is no limit on how often you play.</p></div>
       </details>
 
       <details class="faq-item" open>
         <summary>How do guests work?<svg class="icon icon-sm" aria-hidden="true"><use href="#i-plus"></use></svg></summary>
-        <div class="faq-answer"><p>Every member brings up to 3 guests free on each booking, on every tier. Each additional guest is $10, up to 8 players per bay counting you. You add your guests to the booking when you reserve. When two members share a booking, each brings 3 free guests — 6 free in all — and the bay still tops out at 8 players.</p></div>
+        <div class="faq-answer"><p>Up to 3 nonmember guests per reserved bay, free, on every plan, and 6 people in the bay at most. The guest limit is per bay: two members on a reservation still bring 3 guests between them. Guests come in with a member on the reservation, and there are no paid extra guests.</p></div>
       </details>
 
       <details class="faq-item" open>
-        <summary>How far ahead can I book?<svg class="icon icon-sm" aria-hidden="true"><use href="#i-plus"></use></svg></summary>
-        <div class="faq-answer"><p>Weekday and Full Members book up to 1 week ahead and hold up to 2 active bookings. Premier Members book up to 2 weeks ahead with up to 4 active bookings. Founders book up to 3 weeks ahead with up to 6. Corporate Club booking windows and limits are set up with your team.</p></div>
+        <summary>Can I play with other members?<svg class="icon icon-sm" aria-hidden="true"><use href="#i-plus"></use></svg></summary>
+        <div class="faq-answer"><p>Yes. Invite other members to your reservation. They count toward the 6 people but not as guests, and joining your reservation doesn't use one of theirs. Your plan sets the reservation's length and window, and you stay responsible for it.</p></div>
+      </details>
+
+      <details class="faq-item" open>
+        <summary>How do the 12-month and prepaid options work?<svg class="icon icon-sm" aria-hidden="true"><use href="#i-plus"></use></svg></summary>
+        <div class="faq-answer"><p>A 12-month commitment gives you one month free, spread over 12 monthly payments — Premier is $2,200 for the year (11 payments of $183.33, then $183.37). Prepaying 12 months gives you two months free — Premier is $2,000. Your exact payments, total and terms are shown before you sign.</p></div>
       </details>
 
       <details class="faq-item" open>
         <summary>Can I book more than one bay?<svg class="icon icon-sm" aria-hidden="true"><use href="#i-plus"></use></svg></summary>
-        <div class="faq-answer"><p>A household books one bay at a time — a buddy or spouse pair counts as one household. If a second bay is still empty within 15 minutes of the start time, you can claim it.</p></div>
-      </details>
-
-      <details class="faq-item" open>
-        <summary>How does a buddy or spouse membership work?<svg class="icon icon-sm" aria-hidden="true"><use href="#i-plus"></use></svg></summary>
-        <div class="faq-answer"><p>Two people share one household membership: one tier, one set of booking limits, one bay at a time. Each person gets their own door PIN, signs their own waiver and pays their own half — nothing starts for either of you until both are signed up and paid. The add-on is about a third of the tier price; the exact dollars are in the pricing tables above. Corporate Club doesn't offer a buddy add-on. For the Founders rate, both people must be Founders.</p></div>
-      </details>
-
-      <details class="faq-item" open>
-        <summary>What if my buddy or spouse leaves?<svg class="icon icon-sm" aria-hidden="true"><use href="#i-plus"></use></svg></summary>
-        <div class="faq-answer"><p>The person who stays keeps full access for 30 days at their half of the household rate. After that, they go solo, cancel, or bring in a new buddy. On a 12-month commitment, the commitment stays in place — a replacement buddy who joins within those 30 days takes over the remaining months at the same rate.</p></div>
-      </details>
-
-      <details class="faq-item" open>
-        <summary>How do the 12-month and pay-in-full options work?<svg class="icon icon-sm" aria-hidden="true"><use href="#i-plus"></use></svg></summary>
-        <div class="faq-answer"><p>Commit to 12 months and your monthly rate drops — Premier goes from $200 to $185 a month, for example. It's billed monthly, but it is a full-year commitment: payments continue for all 12 months. Prefer to pay once? Pay for the year up front and get 2 months free (Premier: $2,000 for the year). The commitment agreement you sign at signup has the details.</p></div>
-      </details>
-
-      <details class="faq-item" open>
-        <summary>Why are bookings limited?<svg class="icon icon-sm" aria-hidden="true"><use href="#i-plus"></use></svg></summary>
-        <div class="faq-answer"><p>Booking limits protect availability for all members. Each tier sets how far ahead you can book and how many bookings you can hold at once so tee times stay open for everyone, and memberships themselves are limited for the same reason.</p></div>
+        <div class="faq-answer"><p>A household books one bay at a time — a buddy or spouse pair, or a Corporate account, counts as one household. If a second bay is still empty within 15 minutes of its start time, your household can claim it.</p></div>
       </details>
 
       <details class="faq-item" open>
@@ -632,7 +1003,7 @@
 
       <details class="faq-item" open>
         <summary>Can I visit before joining?<svg class="icon icon-sm" aria-hidden="true"><use href="#i-plus"></use></svg></summary>
-        <div class="faq-answer"><p>There are no walk-ins and no drop-in tee times — day-to-day access is reserved for members and invited guests. Watch for advertised open nights to experience the Studio before joining; non-members reserve those by phone or email, because online booking is for members only.</p></div>
+        <div class="faq-answer"><p>There are no walk-ins and no drop-in tee times — day-to-day access is reserved for members and their guests. Watch for advertised open nights to experience the studio before joining.</p></div>
       </details>
     </div>
   </div>
@@ -672,6 +1043,8 @@
           
           <li><a href="membership.html">Membership</a></li>
           
+          <li><a href="founders.html">Founders Club</a></li>
+          
           <li><a href="on-tour.html">On Tour</a></li>
           
           <li><a href="about.html">About</a></li>
@@ -695,7 +1068,8 @@
         <h4>Join &amp; Connect</h4>
         <ul>
           <li><a href="membership.html#waitlist">Join the Waitlist</a></li>
-          <li><a href="membership.html#founders">Reserve a Founders Spot</a></li>
+          <li><a href="founders.html#priority-list">Join the Founders Priority List</a></li>
+          <li><a href="founders.html#faq">Founders Club FAQ</a></li>
           <li><a href="https://book.worththedrivegolf.com">Book a Mobile Event</a></li>
           <li><a href="mailto:info@worththedrivegolf.com">info@worththedrivegolf.com</a></li>
         </ul>

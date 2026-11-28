@@ -1,0 +1,360 @@
+<!--meta
+{
+  "slug": "founders",
+  "canonical": "founders.html",
+  "title": "Founders Club | Worth the Drive Golf Studio — Be One of the Original 40",
+  "description": "Only 40 founding memberships will ever be issued. Fixed lifetime rates from $75 a month, Premier for $150, seven extra days of advance booking and a Founders-only soft opening. Worth the Drive Golf Studio, Wawaka, Indiana.",
+  "year": 2026
+}
+-->
+
+<!-- HERO — gold is the Founders accent (HANDOFF rule 4) =================== -->
+<section class="band fc-hero page-hero on-dark">
+  <div class="container">
+    <div class="reveal">
+      <span class="founders-pill">Founders Club · Only {{ offer.founders.cap }} will ever be issued</span>
+      <h1 class="h1" style="color:#fff">Be one of the<br/>original {{ offer.founders.cap }}.</h1>
+      <p class="h3 accent-gold" style="margin-top:var(--s2)">{{ offer.founders.discountPercent }} off. Locked in for life.</p>
+      <p class="lead" style="margin-top:var(--s3)">{{ offer.founders.premier.plan }} membership for {{ offer.founders.premier.monthly }} a month{{#if offer.founders.premier.sameAsRegular }} — the same price as a regular {{ offer.founders.premier.sameAsRegular }} membership{{/if}} — with your rate locked in for life. A separate one-time {{ offer.founders.fee }} founding fee applies.</p>
+
+      <div class="fc-price-strip">
+        {{#each offer.founders.plans}}
+        <div class="fc-price{{#if this.featured}} is-featured{{/if}}">
+          <div class="fc-plan">{{ this.short }} Founder</div>
+          <div class="fc-rate">{{ this.founder }}<span>/mo</span></div>
+          <div class="fc-was">Regular {{ this.regular }} · books {{ this.founderAdvance }} ahead</div>
+        </div>
+        {{/each}}
+      </div>
+
+      <div class="actions" style="margin-top:clamp(28px,3vw,40px)">
+        <a class="btn btn-gold" href="{{ foundersCta.href }}" data-founders-cta data-soldout-label="{{ foundersCtaSoldOut.label }}" data-soldout-href="{{ foundersCtaSoldOut.href }}">{{ foundersCta.label }}</a>
+        <a class="btn btn-ghost" href="#compare">Founders vs regular</a>
+      </div>
+      <p class="founders-count is-left" data-founders-count data-founders-total="{{ offer.founders.cap }}" hidden></p>
+      <p class="fine" style="margin-top:var(--s2);color:var(--muted-dark)">{{ foundersCta.note }}. Opening is subject to permits, construction and occupancy approval.</p>
+    </div>
+  </div>
+</section>
+
+<!-- BENEFITS ============================================================= -->
+<section class="band band-footer" id="benefits">
+  <div class="container">
+    <div class="reveal" style="margin-bottom:clamp(32px,4vw,52px)">
+      <span class="eyebrow eyebrow-gold">What Founders get</span>
+      <h2 class="h2">The club's first members, recognized for good.</h2>
+      <p class="lead" style="margin-top:var(--s3)">Founding status sits on top of the {{ offer.founders.eligibleText }} membership you choose. You get that plan's golf, plus all of this.</p>
+    </div>
+    <div class="benefit-grid reveal">
+      <div class="benefit"><svg class="icon" aria-hidden="true"><use href="#i-lock"></use></svg><h3>Lifetime fixed rates</h3><p>From {{ offer.founders.fromMonthly }} a month. Your rate is a fixed dollar amount, not a percentage, so it never rises with regular prices while you stay a member.</p></div>
+      <div class="benefit"><svg class="icon" aria-hidden="true"><use href="#i-calendar"></use></svg><h3>{{ offer.founders.bonusDaysWord }} extra days to book</h3><p>Founders book {{ offer.founders.bonusDays }} days further ahead than their plan: {{ offer.founders.advanceText }}.</p></div>
+      <div class="benefit"><svg class="icon" aria-hidden="true"><use href="#i-door"></use></svg><h3>Founders-only soft opening</h3><p>Play the studio before anyone else, at a Founders-only soft opening ahead of the official opening.</p></div>
+      <div class="benefit"><svg class="icon" aria-hidden="true"><use href="#i-clock"></use></svg><h3>No dues until we open</h3><p>No regular monthly dues are charged until the studio officially opens. A prepaid year starts on opening day, not the day you pay.</p></div>
+      <div class="benefit"><svg class="icon" aria-hidden="true"><use href="#i-flag"></use></svg><h3>Your number, 01–{{ offer.founders.cap }}</h3><p>Every Founder is individually numbered, with a personalized embroidered Founders flag and a permanent place on the Founders Wall (with your consent).</p></div>
+      <div class="benefit"><svg class="icon" aria-hidden="true"><use href="#i-shield"></use></svg><h3>Founders welcome package</h3><p>An exclusive Founders Club welcome package. Its contents will be announced before the presale opens.</p></div>
+      <div class="benefit"><svg class="icon" aria-hidden="true"><use href="#i-users"></use></svg><h3>Founders events</h3><p>A Founders-only opening event, the annual Founders Invitational and invitations to exclusive Founders events.</p></div>
+      <div class="benefit"><svg class="icon" aria-hidden="true"><use href="#i-target"></use></svg><h3>10% off merchandise</h3><p>10% off eligible Worth the Drive branded merchandise.</p></div>
+      <div class="benefit"><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg><h3>Annual savings too</h3><p>Pair your Founders rate with a 12-month commitment (one month free) or 12 months prepaid (two months free).</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- FOUNDERS VS REGULAR ================================================== -->
+<section class="band band-paper" id="compare">
+  <div class="container">
+    <div class="reveal" style="margin-bottom:clamp(28px,3.4vw,44px)">
+      <span class="eyebrow">Founders vs regular</span>
+      <h2 class="h2">Same golf. Better terms.</h2>
+      <p class="lead" style="margin-top:var(--s3)">Founders keep their plan's access schedule, tee-time length, active reservations and reserved hours, and the same guest policy as every member. What changes is the price, how far ahead you book, and everything only Founders get.</p>
+    </div>
+    <div class="reveal">
+      <div class="table-wrap">
+        <table class="price-table fc-table" style="min-width:0">
+          <caption class="sr-only">Regular membership and Founders Club compared</caption>
+          <thead><tr><th scope="col">Benefit</th><th scope="col">Regular</th><th scope="col" class="is-gold">Founders</th></tr></thead>
+          <tbody>
+            {{#each offer.founders.plans}}
+            <tr><th scope="row">{{ this.short }} monthly</th><td>{{ this.regular }}</td><td class="is-gold">{{ this.founder }}</td></tr>
+            {{/each}}
+            {{#each offer.founders.plans}}
+            <tr><th scope="row">{{ this.short }} advance booking</th><td>{{ this.advance }}</td><td class="is-gold">{{ this.founderAdvance }}</td></tr>
+            {{/each}}
+            <tr><th scope="row">Lifetime fixed base rate</th><td>No</td><td class="is-gold">Yes</td></tr>
+            <tr><th scope="row">Founders-only soft opening</th><td>No</td><td class="is-gold">Yes</td></tr>
+            <tr><th scope="row">Numbered Founders recognition</th><td>No</td><td class="is-gold">Yes</td></tr>
+            <tr><th scope="row">Founders welcome package</th><td>No</td><td class="is-gold">Yes</td></tr>
+            <tr><th scope="row">Founders Invitational</th><td>No</td><td class="is-gold">Yes</td></tr>
+            <tr><th scope="row">Eligible merchandise discount</th><td>No</td><td class="is-gold">10%</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FIXED, NOT FLOATING + RATES WITH ANNUAL OPTIONS ======================== -->
+<section class="band band-paper-alt" id="rates">
+  <div class="container">
+    <div class="split reveal" style="align-items:start;margin-bottom:clamp(28px,3.4vw,44px)">
+      <div>
+        <span class="eyebrow">Your rate</span>
+        <h2 class="h2">Fixed dollars, not a floating discount.</h2>
+      </div>
+      <div>
+        <p class="lead">Founders rates are {{ offer.founders.discountPercent }} below today's regular prices, then locked as dollar amounts. They are not {{ offer.founders.discountPercent }} off whatever the regular price becomes.</p>
+        <p style="margin-top:var(--s2)">For example, if the regular {{ offer.founders.premier.plan }} price ever rose to $300, a {{ offer.founders.premier.plan }} Founder would still pay {{ offer.founders.premier.monthly }} a month. Move between {{ offer.founders.eligibleText }} at any time and your Founders rate for that plan comes with you — a Full Founder can move up to {{ offer.founders.premier.plan }} for {{ offer.advantage.founderExtra }} more a month.</p>
+      </div>
+    </div>
+
+    <div class="reveal">
+      <h3 class="h4" style="margin-bottom:12px">Founders rates with the annual options</h3>
+      <p class="fine scroll-hint">Swipe sideways to see every column →</p>
+      <div class="table-wrap">
+        <table class="price-table">
+          <caption class="sr-only">Founders rates month to month, on a 12-month commitment and prepaid</caption>
+          <thead>
+            <tr>
+              <th scope="col">Plan</th>
+              <th scope="col" class="is-gold">Founders monthly</th>
+              <th scope="col">12-month commitment<small>1 month free</small></th>
+              <th scope="col">12 months prepaid<small>2 months free</small></th>
+              <th scope="col">First year prepaid<small>with the {{ offer.founders.fee }} fee</small></th>
+            </tr>
+          </thead>
+          <tbody>
+            {{#each offer.founders.plans}}
+            <tr>
+              <th scope="row">{{ this.short }}</th>
+              <td class="is-gold">{{ this.founder }}<small>/mo</small></td>
+              <td>{{ this.commitYear }}<small> · {{ this.commitSchedule }}</small></td>
+              <td>{{ this.pifYear }}<small> · about {{ this.pifPerMonth }}/mo</small></td>
+              <td>{{ this.firstYearPif }}</td>
+            </tr>
+            {{/each}}
+          </tbody>
+        </table>
+      </div>
+      <p class="fine" style="margin-top:var(--s2)">The one-time {{ offer.founders.fee }} founding fee is separate from your dues and is never discounted. Your exact payments, totals and terms are shown before you agree to anything.</p>
+    </div>
+
+    <div class="reveal" style="margin-top:clamp(32px,4vw,52px)">
+      <h3 class="h4" style="margin-bottom:12px">What a Founders rate is worth</h3>
+      <p class="fine scroll-hint">Swipe sideways to see every column →</p>
+      <div class="table-wrap">
+        <table class="price-table">
+          <caption class="sr-only">Founders savings at today's regular monthly prices</caption>
+          <thead>
+            <tr>
+              <th scope="col">Plan</th>
+              <th scope="col">Saved each month</th>
+              <th scope="col">Saved each year</th>
+              <th scope="col">{{ offer.founders.fee }} fee covered in</th>
+              <th scope="col">Five years, after the fee</th>
+            </tr>
+          </thead>
+          <tbody>
+            {{#each offer.founders.plans}}
+            <tr>
+              <th scope="row">{{ this.short }}</th>
+              <td>{{ this.saveMonth }}</td>
+              <td>{{ this.saveYear }}</td>
+              <td>about {{ this.recoverMonths }} months</td>
+              <td>{{ this.fiveYearNet }}</td>
+            </tr>
+            {{/each}}
+          </tbody>
+        </table>
+      </div>
+      <p class="fine" style="margin-top:var(--s2)">At today's regular month-to-month prices, with a continuous membership on the same plan. These are membership savings, not an investment or a return. If regular prices rise, a fixed Founders rate is worth more.</p>
+    </div>
+  </div>
+</section>
+
+<!-- HOW THE PRESALE WORKS ================================================ -->
+<section class="band band-paper" id="presale">
+  <div class="container">
+    <div class="reveal" style="margin-bottom:clamp(28px,3.4vw,44px)">
+      <span class="eyebrow">How it works</span>
+      <h2 class="h2">From the list to opening day</h2>
+      <p class="lead" style="margin-top:var(--s3)">Nothing is charged and nothing starts just because a date arrives. Each step begins only when the studio announces it.</p>
+    </div>
+    <ol class="phases reveal">
+      <li{{#if isPriorityList}} class="is-now"{{/if}}>
+        <span class="phase-tag">Step 1</span>
+        <h3>Founders Priority List</h3>
+        <p>Free to join, no payment and no obligation. Tell us the plan you're leaning toward. Joining the list does not reserve a founding position.</p>
+      </li>
+      <li{{#if isPresale}} class="is-now"{{/if}}>
+        <span class="phase-tag">Step 2</span>
+        <h3>The presale</h3>
+        <p>Once the building permits are approved, the priority list is invited first, with a proposed 48-hour head start. You choose your plan and how to pay, accept the agreements and pay the {{ offer.founders.fee }} founding fee — and, if you like, prepay your first year. Monthly dues do not start.</p>
+      </li>
+      <li>
+        <span class="phase-tag">Step 3</span>
+        <h3>Founders-only soft opening</h3>
+        <p>About one to two weeks before opening, once the occupancy and safety approvals are in, Founders play first, after a short walkthrough. No monthly dues are charged, and none of a prepaid year is used.</p>
+      </li>
+      <li>
+        <span class="phase-tag">Step 4</span>
+        <h3>Official opening</h3>
+        <p>On the official opening day your membership starts: monthly dues begin, and a 12-month commitment or a prepaid year starts its twelve months.</p>
+      </li>
+    </ol>
+    <p class="fine reveal" style="margin-top:var(--s3)">Opening dates are estimates. Before you pay, the presale terms will state the estimated opening, the latest opening date, and your cancellation and refund rights if the studio opens later than that or cannot open.</p>
+  </div>
+</section>
+
+<!-- PRIORITY LIST / PRESALE ============================================== -->
+<section class="band band-deep" id="priority-list">
+  <div class="container">
+    <div class="split" style="align-items:start">
+      <div class="reveal">
+        <span class="founders-pill">{{ offer.founders.cap }} founding memberships</span>
+        <h2 class="h2">{{#if isPriorityList}}Join the Founders Priority List{{else}}Secure your founding membership{{/if}}</h2>
+        <p class="lead" style="margin-top:var(--s3)">{{#if isPriorityList}}Be first in line when the presale opens. It's free, there's no payment and no obligation, and you can leave the list at any time.{{else}}Choose your plan, see your exact payments and accept the agreements in the members system. Founding positions are confirmed in the order payments go through.{{/if}}</p>
+        <p class="founders-count is-left" data-founders-count data-founders-total="{{ offer.founders.cap }}" hidden></p>
+      </div>
+      <div class="card card-dark reveal" data-delay="1">
+        {{#if isPriorityList}}
+        <!-- Mailchimp audience — the same form as the Membership page, opened on
+             the Founders choice. PAYPLAN needs a matching merge field in the
+             Mailchimp audience before this page is published. -->
+        <form class="wtd-form"
+              action="https://worththedrivegolf.us8.list-manage.com/subscribe/post?u=2ad78f48f86871ac18f97925c&amp;id=ff60f6c0a0&amp;f_id=00596ee1f0"
+              method="post" target="_blank">
+          <div class="field-row">
+            <label class="field"><span>First name</span><input type="text" name="FNAME" autocomplete="given-name"/></label>
+            <label class="field"><span>Last name</span><input type="text" name="LNAME" autocomplete="family-name"/></label>
+          </div>
+          <label class="field"><span>Email address</span><input type="email" name="EMAIL" required autocomplete="email" placeholder="you@example.com"/></label>
+          <label class="field">
+            <span>What are you signing up for?</span>
+            <select name="INTEREST" data-interest>
+              <option value="Founders Club" selected>Founders Priority List — first access to the presale</option>
+              <option value="Studio waitlist">Membership waitlist — updates on opening</option>
+            </select>
+          </label>
+          <label class="field">
+            <span>Plan you're leaning toward <em>(optional)</em></span>
+            <select name="TIER">
+              <option value="">Not sure yet</option>
+              {{#each offer.founders.plans}}
+              <option value="{{ this.name }}">{{ this.short }} Founder — {{ this.founder }}/mo</option>
+              {{/each}}
+            </select>
+          </label>
+          <label class="field">
+            <span>How would you like to pay? <em>(optional)</em></span>
+            <select name="PAYPLAN">
+              <option value="">Not sure yet</option>
+              <option value="Monthly">Month to month</option>
+              <option value="12-month commitment">12-month commitment, billed monthly</option>
+              <option value="12 months prepaid">12 months prepaid</option>
+            </select>
+          </label>
+          <div style="position:absolute;left:-5000px" aria-hidden="true">
+            <input type="text" name="b_2ad78f48f86871ac18f97925c_ff60f6c0a0" tabindex="-1" value=""/>
+          </div>
+          <button type="submit" class="btn btn-gold" data-submit-label data-waitlist-label="Join the Waitlist" style="width:100%;margin-top:var(--s2)">Join the Founders Priority List</button>
+          <p class="fine" style="margin-top:var(--s2)">Free · No payment · By joining you agree to receive emails from Worth the Drive about the Founders Club, membership and the studio. Unsubscribe at any time.</p>
+        </form>
+        {{else}}
+        <ul class="checks">
+          <li><svg class="icon icon-sm icon-gold" aria-hidden="true"><use href="#i-check"></use></svg><span>One-time {{ offer.founders.fee }} founding fee, per person</span></li>
+          <li><svg class="icon icon-sm icon-gold" aria-hidden="true"><use href="#i-check"></use></svg><span>Choose month to month, a 12-month commitment or 12 months prepaid</span></li>
+          <li><svg class="icon icon-sm icon-gold" aria-hidden="true"><use href="#i-check"></use></svg><span>No monthly dues until the official opening</span></li>
+        </ul>
+        <a class="btn btn-gold" href="{{ foundersCta.href }}" data-founders-cta data-soldout-label="{{ foundersCtaSoldOut.label }}" data-soldout-href="{{ foundersCtaSoldOut.href }}" style="width:100%;margin-top:var(--s3)">{{ foundersCta.label }}</a>
+        {{/if}}
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOUNDERS FAQ ========================================================= -->
+<section class="band band-paper" id="faq">
+  <div class="container">
+    <div class="reveal" style="margin-bottom:clamp(32px,4vw,52px)">
+      <span class="eyebrow">Founders Club</span>
+      <h2 class="h2">Questions, answered</h2>
+    </div>
+
+    <div class="faq-grid reveal">
+      <details class="faq-item" open>
+        <summary>What is the {{ offer.founders.fee }} founding fee?<svg class="icon icon-sm" aria-hidden="true"><use href="#i-plus"></use></svg></summary>
+        <div class="faq-answer"><p>A one-time fee, per person, that makes you one of the {{ offer.founders.cap }} Founders. It is separate from your membership dues, is never discounted, and is paid once — not every year. Founding status is personal and can't be transferred.</p></div>
+      </details>
+      <details class="faq-item" open>
+        <summary>What does "locked in for life" mean?<svg class="icon icon-sm" aria-hidden="true"><use href="#i-plus"></use></svg></summary>
+        <div class="faq-answer"><p>Your Founders rate — {{ offer.founders.ratesText }} a month — stays the same for as long as you keep a continuous eligible membership in good standing, even when regular prices go up. It applies while the studio operates and offers memberships.</p></div>
+      </details>
+      <details class="faq-item" open>
+        <summary>Is it a fixed rate or a percentage?<svg class="icon icon-sm" aria-hidden="true"><use href="#i-plus"></use></svg></summary>
+        <div class="faq-answer"><p>A fixed dollar amount. It starts {{ offer.founders.discountPercent }} below today's regular price and then never moves. It is not {{ offer.founders.discountPercent }} off a future regular price.</p></div>
+      </details>
+      <details class="faq-item" open>
+        <summary>Can I still save with an annual plan?<svg class="icon icon-sm" aria-hidden="true"><use href="#i-plus"></use></svg></summary>
+        <div class="faq-answer"><p>Yes. The annual savings apply on top of your Founders rate: a 12-month commitment is one month free, and 12 months prepaid is two months free — {{ offer.founders.premier.plan }} prepaid is {{ offer.advantage.pifFounder }} for the year.</p></div>
+      </details>
+      <details class="faq-item" open>
+        <summary>Can I change plans later?<svg class="icon icon-sm" aria-hidden="true"><use href="#i-plus"></use></svg></summary>
+        <div class="faq-answer"><p>Yes. Move between {{ offer.founders.eligibleText }} and keep the Founders rate for the plan you move to, as long as your membership stays continuous and any 12-month commitment you're in is honoured.</p></div>
+      </details>
+      <details class="faq-item" open>
+        <summary>How do I keep my founding status?<svg class="icon icon-sm" aria-hidden="true"><use href="#i-plus"></use></svg></summary>
+        <div class="faq-answer"><p>Keep a continuous eligible membership in good standing. Changing plans or how you pay, or fixing a failed payment within the grace period, never ends it, and an administrative or payment-processing error never costs you your status. Permanently cancelling, or a lapse that is never put right, can end it as the membership agreement explains. A founding position that ends is never handed to someone else.</p></div>
+      </details>
+      <details class="faq-item" open>
+        <summary>How does Founders booking priority work?<svg class="icon icon-sm" aria-hidden="true"><use href="#i-plus"></use></svg></summary>
+        <div class="faq-answer"><p>You book {{ offer.founders.bonusDays }} days further ahead than your plan allows — {{ offer.founders.advanceText }}. It's a rolling window. Your plan's hours, tee-time length, active reservations and reserved hours stay the same.</p></div>
+      </details>
+      <details class="faq-item" open>
+        <summary>How many guests can Founders bring?<svg class="icon icon-sm" aria-hidden="true"><use href="#i-plus"></use></svg></summary>
+        <div class="faq-answer"><p>The same as every member: up to {{ offer.guests.perBay }} complimentary nonmember guests per bay, and {{ offer.guests.maxPeople }} people in the bay at most, members and guests together.</p></div>
+      </details>
+      <details class="faq-item" open>
+        <summary>What is the Founders soft opening?<svg class="icon icon-sm" aria-hidden="true"><use href="#i-plus"></use></svg></summary>
+        <div class="faq-answer"><p>A Founders-only period of about one to two weeks before the official opening, once the occupancy and safety approvals are in. You'll do a short walkthrough and sign the waiver first. No monthly dues are charged and none of a prepaid year is used.</p></div>
+      </details>
+      <details class="faq-item" open>
+        <summary>When does my billing begin?<svg class="icon icon-sm" aria-hidden="true"><use href="#i-plus"></use></svg></summary>
+        <div class="faq-answer"><p>The founding fee — and a first-year prepayment, if you choose one — is paid in the presale. Monthly dues and every 12-month term start on the official opening day that the studio announces, not on an estimated date.</p></div>
+      </details>
+      <details class="faq-item" open>
+        <summary>What if the opening is delayed?<svg class="icon icon-sm" aria-hidden="true"><use href="#i-plus"></use></svg></summary>
+        <div class="faq-answer"><p>Before you pay, the presale terms will give the estimated opening, the latest opening date, and your cancellation and refund rights if the studio opens after that date or cannot open. If the project can't go ahead, founding fees and unearned prepayments are refunded as those terms and the law provide.</p></div>
+      </details>
+      <details class="faq-item" open>
+        <summary>What's in the welcome package?<svg class="icon icon-sm" aria-hidden="true"><use href="#i-plus"></use></svg></summary>
+        <div class="faq-answer"><p>An exclusive Founders Club welcome package. We'll announce its contents before the presale opens.</p></div>
+      </details>
+      <details class="faq-item" open>
+        <summary>What Founders events are there?<svg class="icon icon-sm" aria-hidden="true"><use href="#i-plus"></use></svg></summary>
+        <div class="faq-answer"><p>A Founders-only opening event, the annual Founders Invitational, and invitations to other exclusive Founders events through the year.</p></div>
+      </details>
+      <details class="faq-item" open>
+        <summary>Is there a merchandise discount?<svg class="icon icon-sm" aria-hidden="true"><use href="#i-plus"></use></svg></summary>
+        <div class="faq-answer"><p>Yes: 10% off eligible Worth the Drive branded merchandise.</p></div>
+      </details>
+      <details class="faq-item" open>
+        <summary>Can a buddy or spouse household be Founders?<svg class="icon icon-sm" aria-hidden="true"><use href="#i-plus"></use></svg></summary>
+        <div class="faq-answer"><p>Yes, if both of you are Founders: each of you pays the founding fee and takes one of the {{ offer.founders.cap }} positions. The buddy or spouse add-on is not part of the Founders rate.</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- CLOSING CTA ========================================================== -->
+<section class="band band-footer center">
+  <div class="container">
+    <div class="reveal stack">
+      <span class="founders-pill">Only {{ offer.founders.cap }} · Never reissued</span>
+      <h2 class="h2">The founding class is forming.</h2>
+      <p class="lead">{{ offer.founders.premier.plan }} for {{ offer.founders.premier.monthly }} a month, locked in for life.</p>
+      <div class="actions">
+        <a class="btn btn-gold" href="{{ foundersCta.href }}" data-founders-cta data-soldout-label="{{ foundersCtaSoldOut.label }}" data-soldout-href="{{ foundersCtaSoldOut.href }}">{{ foundersCta.label }}</a>
+        <a class="btn btn-ghost" href="membership.html#compare">Compare memberships</a>
+      </div>
+    </div>
+  </div>
+</section>

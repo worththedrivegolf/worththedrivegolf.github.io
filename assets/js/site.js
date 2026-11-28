@@ -143,17 +143,43 @@
         // Reject anything that is not a plain whole number.
         if (typeof left !== 'number' || !isFinite(left) || Math.floor(left) !== left) return;
 
+        var total = 0;
         counters.forEach(function (el) {
-          var total = parseInt(el.getAttribute('data-founders-total'), 10);
+          total = parseInt(el.getAttribute('data-founders-total'), 10);
           if (!total || left < 0 || left > total) return;   // out of range: stay hidden
           el.textContent = left === 0
-            ? 'All ' + total + ' founding spots are claimed'
-            : left + ' of ' + total + ' spots remaining';
+            ? 'Founders Club sold out — all ' + total + ' founding memberships issued'
+            : left + ' of ' + total + ' founding memberships remaining';
           el.hidden = false;
         });
+        // Sold out: every Founders call to action becomes the waitlist (Josh's brief
+        // 2026-11-28 §12A). The labels come from site.json via data attributes.
+        if (left === 0 && total) {
+          document.querySelectorAll('[data-founders-cta]').forEach(function (a) {
+            var label = a.getAttribute('data-soldout-label');
+            var href = a.getAttribute('data-soldout-href');
+            if (label) a.textContent = label;
+            if (href) a.setAttribute('href', href);
+          });
+        }
       })
       .catch(function () { /* offline or missing: the counter simply never appears */ });
   }
+
+  /* --- Pay-option switch on the Membership plan cards ---------------------
+     Month to month / 12-month commitment / 12 months prepaid. Every amount is
+     already in the page (generated); this only chooses which one shows. Without
+     JS the switch is hidden and all three show (CSS .no-js). */
+  document.querySelectorAll('[data-plans]').forEach(function (box) {
+    var buttons = [].slice.call(box.querySelectorAll('[data-mode-btn]'));
+    buttons.forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var mode = btn.getAttribute('data-mode-btn');
+        box.setAttribute('data-mode', mode);
+        buttons.forEach(function (b) { b.setAttribute('aria-pressed', b === btn ? 'true' : 'false'); });
+      });
+    });
+  });
 
   /* --- Swipe dots for the mobile tier row ------------------------------- */
 
@@ -338,8 +364,8 @@
   function syncSubmitLabel() {
     if (!submitBtn || !interestField) return;
     submitBtn.textContent = interestField.value === 'Founders Club'
-      ? 'Reserve My Founders Spot'
-      : defaultLabel;
+      ? 'Join the Founders Priority List'
+      : (submitBtn.getAttribute('data-waitlist-label') || defaultLabel);
   }
 
   if (interestField) interestField.addEventListener('change', syncSubmitLabel);
@@ -348,7 +374,7 @@
      membership.html#founders, and without this the visitor would land on the
      right section with the wrong option selected and have to set it by hand —
      which is the second click this whole change exists to remove. */
-  if (interestField && window.location.hash === '#founders') {
+  if (interestField && (window.location.hash === '#founders' || window.location.hash === '#priority-list')) {
     interestField.value = 'Founders Club';
   }
 

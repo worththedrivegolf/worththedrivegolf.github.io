@@ -354,6 +354,26 @@ function build() {
   // CTA config resolves once, here — flipping site.cta.state swaps every
   // surface with no layout change (HANDOFF rule 3).
   site.ctas = site.cta.state === 'open' ? site.cta.open : site.cta.preOpening;
+  // The Founders call to action follows the launch phase generated into offer.phase from the
+  // members settings (Josh's brief 2026-11-28 §14). Sold out wins over any phase; the runtime
+  // counter (/founders.json remaining 0) swaps it in the browser too (site.js).
+  const phase = (site.offer && site.offer.phase) || 'priority_list';
+  const fc = site.cta.founders || {};
+  site.foundersSoldOut = !!(site.launch && site.launch.foundersSoldOut);
+  site.foundersCta = site.foundersSoldOut ? fc.soldOut
+    : (phase === 'priority_list' ? fc.priority_list : fc.presale);
+  site.foundersCtaSoldOut = fc.soldOut;
+  site.isPriorityList = !site.foundersSoldOut && phase === 'priority_list';
+  site.isPresale = !site.foundersSoldOut && phase !== 'priority_list';
+  // Words for each plan (membershipCopy.plans, hand-written) beside its numbers (offer, generated).
+  if (site.offer) {
+    const words = (site.membershipCopy && site.membershipCopy.plans) || {};
+    const attach = (p) => { if (p) p.copy = words[p.id] || {}; };
+    (site.offer.plans || []).forEach(attach);
+    (site.offer.individual || []).forEach(attach);
+    attach(site.offer.corporate);
+    (site.offer.founders && site.offer.founders.plans || []).forEach(attach);
+  }
 
   // Discovered from the folder, not configured. See loadGallery.
   site.gallery = loadGallery();
