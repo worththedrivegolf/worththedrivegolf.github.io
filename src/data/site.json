@@ -444,19 +444,19 @@
         "maxPeople": 6,
         "buddyAllowed": true,
         "buddy": {
-          "add": "$30",
-          "addCents": 3000,
-          "total": "$130",
-          "each": "$65",
+          "add": "$50",
+          "addCents": 5000,
+          "total": "$150",
+          "each": "$75",
           "commit": {
-            "total": "$119.17",
-            "each": "$59.59 and $59.58",
-            "year": "$1,430",
-            "schedule": "11 payments of $59.59, then $59.51"
+            "total": "$137.50",
+            "each": "$68.75",
+            "year": "$1,650",
+            "schedule": "12 payments of $68.75"
           },
           "pif": {
-            "year": "$1,300",
-            "each": "$650"
+            "year": "$1,500",
+            "each": "$750"
           }
         },
         "leaguePriority": false,
@@ -488,19 +488,19 @@
           "recoverMonths": "20",
           "fiveYearNet": "$1,000",
           "buddy": {
-            "add": "$30",
-            "addCents": 3000,
-            "total": "$105",
-            "each": "$52.50",
+            "add": "$50",
+            "addCents": 5000,
+            "total": "$125",
+            "each": "$62.50",
             "commit": {
-              "total": "$96.25",
-              "each": "$48.13 and $48.12",
-              "year": "$1,155",
-              "schedule": "11 payments of $48.13, then $48.07"
+              "total": "$114.58",
+              "each": "$57.29",
+              "year": "$1,375",
+              "schedule": "11 payments of $57.29, then $57.31"
             },
             "pif": {
-              "year": "$1,050",
-              "each": "$525"
+              "year": "$1,250",
+              "each": "$625"
             }
           }
         }
@@ -654,19 +654,19 @@
         "maxPeople": 6,
         "buddyAllowed": true,
         "buddy": {
-          "add": "$70",
-          "addCents": 7000,
-          "total": "$270",
-          "each": "$135",
+          "add": "$50",
+          "addCents": 5000,
+          "total": "$250",
+          "each": "$125",
           "commit": {
-            "total": "$247.50",
-            "each": "$123.75",
-            "year": "$2,970",
-            "schedule": "12 payments of $123.75"
+            "total": "$229.17",
+            "each": "$114.59 and $114.58",
+            "year": "$2,750",
+            "schedule": "11 payments of $114.59, then $114.51"
           },
           "pif": {
-            "year": "$2,700",
-            "each": "$1,350"
+            "year": "$2,500",
+            "each": "$1,250"
           }
         },
         "leaguePriority": true,
@@ -698,19 +698,19 @@
           "recoverMonths": "10",
           "fiveYearNet": "$2,500",
           "buddy": {
-            "add": "$70",
-            "addCents": 7000,
-            "total": "$220",
-            "each": "$110",
+            "add": "$50",
+            "addCents": 5000,
+            "total": "$200",
+            "each": "$100",
             "commit": {
-              "total": "$201.67",
-              "each": "$100.84 and $100.83",
-              "year": "$2,420",
-              "schedule": "11 payments of $100.84, then $100.76"
+              "total": "$183.33",
+              "each": "$91.67 and $91.66",
+              "year": "$2,200",
+              "schedule": "11 payments of $91.67, then $91.63"
             },
             "pif": {
-              "year": "$2,200",
-              "each": "$1,100"
+              "year": "$2,000",
+              "each": "$1,000"
             }
           }
         }
@@ -810,19 +810,19 @@
         "maxPeople": 6,
         "buddyAllowed": true,
         "buddy": {
-          "add": "$30",
-          "addCents": 3000,
-          "total": "$130",
-          "each": "$65",
+          "add": "$50",
+          "addCents": 5000,
+          "total": "$150",
+          "each": "$75",
           "commit": {
-            "total": "$119.17",
-            "each": "$59.59 and $59.58",
-            "year": "$1,430",
-            "schedule": "11 payments of $59.59, then $59.51"
+            "total": "$137.50",
+            "each": "$68.75",
+            "year": "$1,650",
+            "schedule": "12 payments of $68.75"
           },
           "pif": {
-            "year": "$1,300",
-            "each": "$650"
+            "year": "$1,500",
+            "each": "$750"
           }
         },
         "leaguePriority": false,
@@ -854,19 +854,19 @@
           "recoverMonths": "20",
           "fiveYearNet": "$1,000",
           "buddy": {
-            "add": "$30",
-            "addCents": 3000,
-            "total": "$105",
-            "each": "$52.50",
+            "add": "$50",
+            "addCents": 5000,
+            "total": "$125",
+            "each": "$62.50",
             "commit": {
-              "total": "$96.25",
-              "each": "$48.13 and $48.12",
-              "year": "$1,155",
-              "schedule": "11 payments of $48.13, then $48.07"
+              "total": "$114.58",
+              "each": "$57.29",
+              "year": "$1,375",
+              "schedule": "11 payments of $57.29, then $57.31"
             },
             "pif": {
-              "year": "$1,050",
-              "each": "$525"
+              "year": "$1,250",
+              "each": "$625"
             }
           }
         }
@@ -1020,19 +1020,19 @@
         "maxPeople": 6,
         "buddyAllowed": true,
         "buddy": {
-          "add": "$70",
-          "addCents": 7000,
-          "total": "$270",
-          "each": "$135",
+          "add": "$50",
+          "addCents": 5000,
+          "total": "$250",
+          "each": "$125",
           "commit": {
-            "total": "$247.50",
-            "each": "$123.75",
-            "year": "$2,970",
-            "schedule": "12 payments of $123.75"
+            "total": "$229.17",
+            "each": "$114.59 and $114.58",
+            "year": "$2,750",
+            "schedule": "11 payments of $114.59, then $114.51"
           },
           "pif": {
-            "year": "$2,700",
-            "each": "$1,350"
+            "year": "$2,500",
+            "each": "$1,250"
           }
         },
         "leaguePriority": true,
@@ -1064,19 +1064,19 @@
           "recoverMonths": "10",
           "fiveYearNet": "$2,500",
           "buddy": {
-            "add": "$70",
-            "addCents": 7000,
-            "total": "$220",
-            "each": "$110",
+            "add": "$50",
+            "addCents": 5000,
+            "total": "$200",
+            "each": "$100",
             "commit": {
-              "total": "$201.67",
-              "each": "$100.84 and $100.83",
-              "year": "$2,420",
-              "schedule": "11 payments of $100.84, then $100.76"
+              "total": "$183.33",
+              "each": "$91.67 and $91.66",
+              "year": "$2,200",
+              "schedule": "11 payments of $91.67, then $91.63"
             },
             "pif": {
-              "year": "$2,200",
-              "each": "$1,100"
+              "year": "$2,000",
+              "each": "$1,000"
             }
           }
         }
