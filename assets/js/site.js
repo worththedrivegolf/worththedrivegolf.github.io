@@ -329,6 +329,22 @@
     sync();
   });
 
+  /* --- Campaign measurement ---------------------------------------------
+     A list sign-up leaves the site (the form posts to Mailchimp in a new tab),
+     so GA4 never sees it. Record one generate_lead event per submit with the
+     list chosen, so a Facebook post's UTM link can be credited with sign-ups.
+     No name or email is sent to Google. */
+  document.querySelectorAll('form[action*="list-manage.com"]').forEach(function (form) {
+    form.addEventListener('submit', function () {
+      if (typeof window.gtag !== 'function') return;
+      var interest = form.querySelector('[name="INTEREST"]');
+      window.gtag('event', 'generate_lead', {
+        lead_list: interest && interest.value === 'Founders Club' ? 'founders_priority_list' : 'membership_waitlist',
+        page: window.location.pathname
+      });
+    });
+  });
+
   /* --- Waitlist form intent ----------------------------------------------
      One form, one Mailchimp audience. "Reserve a Founders Spot" and "Reserve
      this tier" both land here, so they say which one they meant rather than
