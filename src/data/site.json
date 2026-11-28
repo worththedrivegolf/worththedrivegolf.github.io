@@ -103,7 +103,7 @@
     "mobile": "Opening early 2027",
     "mobileGold": "Founders Club forming"
   },
-  "_tiersComment": "Updated Nov 26 2026 to the owner's membership decisions (Nov 6–21): 30-minute steps with a 2-hour maximum, 3 free guests per booking on every tier at $10 each after that, 8 players per bay, booking windows and active-booking limits per tier, peak = weekdays 5–10 PM plus weekends, buddy/spouse pricing in dollars. The membership system, waiver and agreements must say the same thing — change both together.",
+  "_tiersComment": "Updated Nov 28 2026 to Membership 2027 (AD-055, approved Nov 27-28; interim correction OPN-008a): 30-minute steps from a 1-hour minimum up to 2 h Weekday / 3 h Full / 4 h Premier and Corporate; 1 / 1 / 2 / 2 active bookings; 2 / 3 / 8 / 8 h reserved at a time; Full is 24/7; up to 3 complimentary guests and 6 people per bay, no guest fee; a flat $50 spouse or buddy add-on; Premier marked Recommended with early league registration. Numbers come from wtd-members src/documents/tools/site-data.js siteValues() on membership/restructure-2027 (3610571). The membership system, waiver and agreements must say the same thing — change both together.",
   "tiers": [
     {
       "id": "weekday",
@@ -115,69 +115,69 @@
       "featured": false,
       "defining": [
         "Weekdays, midnight to 5 PM — no weekday evenings or weekends",
-        "Book in 30-minute steps, up to 2 hours",
-        "3 free guests per booking, then $10 each",
-        "Book 1 week ahead · 2 active bookings"
+        "Book 1 to 2 hours at a time",
+        "Up to 3 guests free, 6 people per bay",
+        "Book 1 week ahead · 1 active booking"
       ],
       "benefits": [
         "Weekdays, midnight to 5 PM — no weekday evenings or weekends",
-        "Book in 30-minute steps, up to 2 hours",
-        "3 free guests per booking, then $10 each (up to 8 players per bay)",
+        "Book in 30-minute steps, from 1 hour up to 2 hours",
+        "Up to 3 complimentary guests per bay, up to 6 people per bay, no guest fee",
         "Book up to 1 week ahead",
-        "Up to 2 active bookings at a time",
-        "Add a buddy or spouse — see pricing below",
-        "Swing A.I. Trainer included",
-        "Priority registration & preferred pricing on league play"
+        "1 active booking at a time (up to 2 hours reserved)",
+        "Add a spouse or buddy for $50 a month",
+        "Swing A.I. Trainer, member lounge and mezzanine putting green",
+        "Preferred pricing on league play"
       ]
     },
     {
       "id": "full",
       "name": "Full Member",
-      "tier": "Tier 2 — Most Popular",
+      "tier": "Tier 2",
       "persona": "The club, any hour",
       "price": 150,
       "cadence": "/mo",
-      "featured": true,
+      "featured": false,
       "defining": [
-        "Unlimited play off-peak — peak is weekdays 5–10 PM and weekends",
-        "Book in 30-minute steps, up to 2 hours",
-        "3 free guests per booking, then $10 each",
-        "Book 1 week ahead · 2 active bookings"
+        "Play any time, 24/7 — peak hours included",
+        "Book 1 to 3 hours at a time",
+        "Up to 3 guests free, 6 people per bay",
+        "Book 1 week ahead · 1 active booking"
       ],
       "benefits": [
-        "Unlimited play off-peak (peak is weekdays 5–10 PM and weekends)",
-        "Book in 30-minute steps, up to 2 hours",
-        "3 free guests per booking, then $10 each (up to 8 players per bay)",
+        "Play any time, 24/7 — peak hours included",
+        "Book in 30-minute steps, from 1 hour up to 3 hours",
+        "Up to 3 complimentary guests per bay, up to 6 people per bay, no guest fee",
         "Book up to 1 week ahead",
-        "Up to 2 active bookings at a time",
-        "Add a buddy or spouse — see pricing below",
-        "Swing A.I. Trainer included",
-        "Priority registration & preferred pricing on league play"
+        "1 active booking at a time (up to 3 hours reserved)",
+        "Add a spouse or buddy for $50 a month",
+        "Swing A.I. Trainer, member lounge and mezzanine putting green",
+        "Preferred pricing on league play"
       ]
     },
     {
       "id": "premier",
       "name": "Premier Member",
-      "tier": "Tier 3",
+      "tier": "Tier 3 — Recommended",
       "persona": "Bring your foursome",
       "price": 200,
       "cadence": "/mo",
-      "featured": false,
+      "featured": true,
       "defining": [
-        "Unlimited play any time — peak hours included",
-        "Book in 30-minute steps, up to 2 hours",
-        "3 free guests per booking, then $10 each",
-        "Book 2 weeks ahead · 4 active bookings"
+        "Play any time, 24/7 — peak hours included",
+        "Book 1 to 4 hours at a time",
+        "Up to 3 guests free, 6 people per bay",
+        "Book 2 weeks ahead · 2 active bookings"
       ],
       "benefits": [
-        "Unlimited play any time — peak hours included",
-        "Book in 30-minute steps, up to 2 hours",
-        "3 free guests per booking, then $10 each (up to 8 players per bay)",
+        "Play any time, 24/7 — peak hours included",
+        "Book in 30-minute steps, from 1 hour up to 4 hours",
+        "Up to 3 complimentary guests per bay, up to 6 people per bay, no guest fee",
         "Book up to 2 weeks ahead",
-        "Up to 4 active bookings at a time",
-        "Add a buddy or spouse — see pricing below",
-        "Swing A.I. Trainer included",
-        "Priority registration & preferred pricing on league play"
+        "2 active bookings at a time (up to 8 hours reserved)",
+        "Add a spouse or buddy for $50 a month",
+        "Swing A.I. Trainer, member lounge and mezzanine putting green",
+        "Early registration for leagues and events, and preferred pricing on league play"
       ]
     },
     {
@@ -192,45 +192,45 @@
       "defining": [
         "Full access, any time, for your team",
         "Two key-access users on the account",
-        "3 free guests per booking, then $10 each",
+        "Up to 3 guests free, 6 people per bay",
         "1 private event per year included"
       ],
       "benefits": [
         "Full access, any time, for your team",
         "Two key-access users on the account",
-        "Book in 30-minute steps, up to 2 hours",
-        "3 free guests per booking, then $10 each (up to 8 players per bay)",
-        "Booking window and limits set up for your team",
+        "Book in 30-minute steps, from 1 hour up to 4 hours",
+        "Up to 3 complimentary guests per bay, up to 6 people per bay, no guest fee",
+        "Book up to 2 weeks ahead · 2 active bookings (up to 8 hours reserved)",
         "1 private event per year included",
-        "Swing A.I. Trainer included",
-        "Priority registration & preferred pricing on league play"
+        "Swing A.I. Trainer, member lounge and mezzanine putting green",
+        "Preferred pricing on league play"
       ]
     }
   ],
   "membershipNotes": {
-    "everyTier": "Every tier: priority registration & preferred pricing on league play",
+    "everyTier": "Every tier: preferred pricing on league play · Premier: early registration",
     "annual": "12-month plans: about 1 month free — or 2 months free paid in full",
     "limits": "Booking limits protect availability for all members.",
     "waitlistNote": "The waitlist records your preferred tier — no payment required."
   },
   "pricing": {
-    "_comment": "Dollar amounts shown in the Membership page pricing tables. Rule (owner, Nov 2026): every recurring price rounds to the nearest $5, halves up. 12-month rate = list x 11/12. Pay in full = 10 months of list. Buddy or spouse add-on = 33% of the regular base price; the pair is split in half and rounded per person, so the total for two is exactly twice each person's charge. Values were generated and checked by script against the owner's check table.",
+    "_comment": "Dollar amounts shown in the Membership page pricing tables, from wtd-members src/documents/tools/site-data.js siteValues() (what Stripe is charged) on membership/restructure-2027 (3610571), Nov 28 2026. 12-month plans: 11 months at list, billed monthly, payments rounded to the nearest whole dollar with the final (12th) payment adjusted (commit = the first 11 payments). Pay in full = 10 months of list. Spouse or buddy add-on = a flat $50 a month on the list price, split between the two payers.",
     "rows": [
       {
         "name": "Weekday Member",
         "monthly": 100,
-        "commit": 90,
+        "commit": 92,
         "payInFull": 1000,
         "buddy": {
           "monthly": {
-            "addon": 30,
-            "total": 130,
-            "each": 65
+            "addon": 50,
+            "total": 150,
+            "each": 75
           },
           "commit": {
-            "addon": 30,
-            "total": 120,
-            "each": 60
+            "addon": 46,
+            "total": 138,
+            "each": "69"
           }
         },
         "payInFullLabel": "1,000"
@@ -238,7 +238,7 @@
       {
         "name": "Full Member",
         "monthly": 150,
-        "commit": 140,
+        "commit": 138,
         "payInFull": 1500,
         "buddy": {
           "monthly": {
@@ -247,9 +247,9 @@
             "each": 100
           },
           "commit": {
-            "addon": 50,
-            "total": 190,
-            "each": 95
+            "addon": 45,
+            "total": 183,
+            "each": "91.50"
           }
         },
         "payInFullLabel": "1,500"
@@ -257,18 +257,18 @@
       {
         "name": "Premier Member",
         "monthly": 200,
-        "commit": 185,
+        "commit": 183,
         "payInFull": 2000,
         "buddy": {
           "monthly": {
-            "addon": 70,
-            "total": 270,
-            "each": 135
-          },
-          "commit": {
-            "addon": 65,
+            "addon": 50,
             "total": 250,
             "each": 125
+          },
+          "commit": {
+            "addon": 46,
+            "total": 229,
+            "each": "114.50"
           }
         },
         "payInFullLabel": "2,000"
@@ -276,7 +276,7 @@
       {
         "name": "Corporate Club",
         "monthly": 400,
-        "commit": 365,
+        "commit": 367,
         "payInFull": 4000,
         "payInFullLabel": "4,000"
       }
