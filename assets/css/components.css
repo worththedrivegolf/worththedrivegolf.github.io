@@ -1364,7 +1364,9 @@ html:not(.no-js) .plans[data-mode="pif"] .pm-monthly { display: none; }
 @media (max-width: 700px) { .guest-table thead th { font-size: 0.6875rem; letter-spacing: 0.04em; } }
 
 /* ===== Founders Club page ================================================ */
-.fc-hero { background: radial-gradient(120% 140% at 85% 0%, rgba(245, 197, 24, 0.10), transparent 55%), var(--navy-footer); }
+.fc-hero { background: radial-gradient(120% 140% at 85% 0%, rgba(245, 197, 24, 0.10), transparent 55%), var(--navy-footer); color: var(--body-dark); }
+.fc-hero .lead { color: var(--body-dark); }
+.fc-hero h1, .fc-hero h2, .fc-hero h3:not(.accent-gold) { color: #fff; }
 .fc-hero .h1 { font-size: clamp(2.6rem, 1.4rem + 4.6vw, 5.4rem); }
 .fc-price-strip { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(min(200px, 100%), 1fr)); margin-top: clamp(28px, 3vw, 44px); max-width: 860px; }
 .fc-price { border: 1px solid rgba(245, 197, 24, 0.28); background: rgba(245, 197, 24, 0.05); border-radius: var(--radius); padding: 18px 20px; }
