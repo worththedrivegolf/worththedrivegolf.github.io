@@ -37,6 +37,14 @@ jobs:
         with:
           node-version: '22.x'
 
+      # GitHub's Ubuntu runners no longer ship ImageMagick, so `convert` and
+      # `identify` below were "command not found" on every run.
+      - name: Install ImageMagick
+        run: |
+          sudo apt-get update -q
+          sudo apt-get install -y -q imagemagick
+          convert -version | head -1
+
       # Phone photos carry EXIF, which includes GPS coordinates. This repo is
       # public, so every processed image is stripped before it is committed —
       # otherwise dropping a picture taken at a customer's house would publish
