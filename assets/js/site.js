@@ -216,9 +216,14 @@
         .then(function (r) { return r.ok ? r.json() : null; })
         .then(function (data) {
           if (!data || !Array.isArray(data.plans)) return;
-          // The "in development" note goes away only on an explicit installerReady: true.
+          // The waiting list goes away, and the note becomes the app's own, only on an explicit installerReady: true.
           if (data.installerReady === true) {
             document.querySelectorAll('[data-sw-dev]').forEach(function (el) { el.hidden = true; });
+            var note = data.notice || {};
+            var noteTitle = document.querySelector('[data-sw-note-title]');
+            var noteText = document.querySelector('[data-sw-note-text]');
+            if (noteTitle) noteTitle.textContent = (swStr(note.title) || 'Free beta') + '.';
+            if (noteText && swStr(note.text)) noteText.textContent = note.text;
           }
           var groups = {};
           (Array.isArray(data.groups) ? data.groups : []).forEach(function (g) {
