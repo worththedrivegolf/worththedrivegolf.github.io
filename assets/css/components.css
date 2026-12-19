@@ -1399,6 +1399,16 @@ html:not(.no-js) .plans[data-mode="pif"] .pm-monthly { display: none; }
   .header-phone { display: none; }
   .site-nav ul { gap: clamp(14px, 1.5vw, 20px); }
 }
+/* Phones: less space around the two buttons, so the menu button stays inside the margin. Tap height is unchanged. */
+@media (max-width: 411px) {
+  .header-inner { gap: 8px; }
+  .header-actions { gap: 6px; }
+  .header-actions .btn-sm { padding-inline: 11px; }
+}
+@media (max-width: 343px) {
+  .header-inner .brand-link img { height: 36px; }
+  .header-actions .btn-sm { padding-inline: 9px; letter-spacing: 0.06em; }
+}
 /* One more link (Software): on a small laptop the two buttons use their short labels, so the whole menu still fits. */
 @media (min-width: 1025px) and (max-width: 1199px) {
   .header-actions .lbl-full  { display: none; }
