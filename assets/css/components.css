@@ -1356,6 +1356,10 @@ html:not(.no-js) .plans[data-mode="pif"] .pm-monthly { display: none; }
 .mini-table s { color: var(--muted-dark); }
 .mini-table b { color: var(--gold); font-size: 1.125rem; }
 .mini-table tbody tr:last-child th, .mini-table tbody tr:last-child td { border-bottom: 0; }
+/* The smallest phones: the Founders rates table sets the width of its card, so the card gives up side padding to stay on the screen. */
+@media (max-width: 343px) {
+  .founders-card { padding-inline: 12px; }
+}
 
 .corp-price { display: flex; align-items: baseline; gap: 6px; color: var(--muted-light); }
 .tier-price-dark { font-family: var(--font-display); font-size: 2.75rem; font-weight: 700; line-height: 1; color: var(--ink); }
