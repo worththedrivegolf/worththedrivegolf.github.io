@@ -310,6 +310,29 @@
   </div>
 </section>
 
+<!-- 10b · WTD SOFTWARE — the software line, not the Studio (AD-140) ======
+     Nothing about a plan is written here: names, words and prices come from
+     urls.softwarePricingApi at runtime (site.js "WTD software plans"). Until
+     that answers (no JS, offline, a changed shape) the grid stays hidden and
+     the button to the pricing page is the whole section. Never a competitor's
+     name; never the Studio's membership prices or its Founders Club. -->
+<section class="band band-paper" id="wtd-software">
+  <div class="container">
+    <div class="reveal" style="margin-bottom:clamp(28px,3.4vw,44px)">
+      <span class="eyebrow">WTD software</span>
+      <h2 class="h2">Stats and leagues for your own sim</h2>
+      <p class="lead" style="margin-top:var(--s3)">Worth the Drive makes its own golf stats and league software. Put it on your own simulator at home, or give it to the golfers at your studio's bays.</p>
+    </div>
+
+    <ul class="sw-grid" data-wtd-software data-pricing-api="{{ urls.softwarePricingApi }}" data-pricing-page="{{ urls.softwarePricing }}" aria-label="WTD software plans" hidden></ul>
+
+    <div class="actions" style="margin-top:var(--s4)">
+      <a class="btn btn-primary" href="{{ urls.softwarePricing }}">See WTD software plans</a>
+    </div>
+    <p class="fine" style="margin-top:var(--s2)">WTD software plans are for your own simulator or studio. They are separate from Studio memberships and the Founders Club.</p>
+  </div>
+</section>
+
 <!-- 11 · LOCAL PROOF ===================================================== -->
 <section class="band band-navy">
   <div class="container">

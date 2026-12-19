@@ -35,7 +35,9 @@
   },
   "urls": {
     "booking": "https://book.worththedrivegolf.com",
-    "site": "https://worththedrivegolf.com"
+    "site": "https://worththedrivegolf.com",
+    "softwarePricing": "https://leagues.worththedrivegolf.com/pricing",
+    "softwarePricingApi": "https://leagues.worththedrivegolf.com/api/public/pricing"
   },
   "_ctaComment": "HANDOFF rule 3: CTAs are swappable config. `state` is the studio (pre-opening / open). The Founders call to action follows `launch.phase` (Josh's brief 2026-11-28 §14): priority_list = free Founders Priority List (no payment), presale = Secure Your Founding Membership (only once Josh activates the presale in the members system), and `launch.foundersSoldOut` true (or /founders.json remaining 0 at runtime) = Founders Club Sold Out. build.js resolves `ctas` and `foundersCta`; no layout changes.",
   "cta": {

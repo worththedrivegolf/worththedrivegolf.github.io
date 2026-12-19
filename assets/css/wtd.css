@@ -1741,3 +1741,38 @@ html:not(.no-js) .plans[data-mode="pif"] .pm-monthly { display: none; }
   .header-phone { display: none; }
   .site-nav ul { gap: clamp(14px, 1.5vw, 24px); }
 }
+
+/* ===== WTD software plans (home page, AD-140) =============================
+   Cards are drawn by site.js from the pricing JSON; the grid stays hidden until
+   then. Green and navy only: gold stays the Studio Founders Club's colour. */
+.sw-grid { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--gap); grid-template-columns: repeat(auto-fit, minmax(min(250px, 100%), 1fr)); }
+.sw-grid[hidden] { display: none; }
+@media (min-width: 1100px) { .sw-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+.sw-card { display: flex; flex-direction: column; background: #fff; border: 1px solid var(--line-light); border-radius: var(--radius); padding: 22px 24px; }
+.sw-group { font-family: var(--font-display); font-size: 0.6875rem; font-weight: 600; letter-spacing: 0.18em; text-transform: uppercase; color: var(--green-deep); }
+.sw-name { margin: 8px 0 6px; font-size: 1.25rem; letter-spacing: 0.03em; color: var(--ink); }
+.sw-pitch { margin: 0 0 16px; font-size: 0.875rem; line-height: 1.6; flex: 1; }
+.sw-price { margin: 0; font-family: var(--font-display); font-size: 2.25rem; font-weight: 700; line-height: 1; color: var(--ink); }
+.sw-price span { font-size: 0.9375rem; font-weight: 500; color: var(--muted-light); letter-spacing: 0.02em; }
+.sw-sub { margin: 6px 0 0; font-size: 0.8125rem; line-height: 1.5; color: var(--body-light-2); }
+.sw-card .link-arrow { margin-top: 16px; align-self: flex-start; }
+@media (max-width: 767px) {
+  /* one swipeable row, the next card peeking in (the membership cards' pattern) */
+  .sw-grid {
+    grid-auto-flow: column;
+    grid-auto-columns: minmax(250px, 82%);
+    grid-template-columns: none;
+    gap: 14px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scroll-padding-inline: 24px;
+    margin-inline: -24px;
+    padding-inline: 24px;
+    padding-bottom: 8px;
+    scrollbar-width: none;
+  }
+  .sw-grid::-webkit-scrollbar { display: none; }
+  .sw-card { scroll-snap-align: start; padding: 18px 20px; }
+  .sw-pitch { margin-bottom: 12px; }
+  .sw-price { font-size: 1.875rem; }
+}

@@ -166,6 +166,91 @@
       .catch(function () { /* offline or missing: the counter simply never appears */ });
   }
 
+  /* --- WTD software plans (home page, AD-140) ------------------------------
+     Every plan name, line and price comes from the members app's public
+     pricing JSON (data-pricing-api), which allows this site's origin. Nothing
+     is typed here. Text goes in with textContent only. A plan that is "coming
+     later" or has no price is left to the pricing page. Any failure (offline,
+     blocked, a changed shape) leaves the grid hidden: the section is then just
+     its button to the pricing page, never a wrong or half-drawn price. */
+
+  var swGrid = document.querySelector('[data-wtd-software]');
+  if (swGrid && window.fetch) {
+    var swApi = swGrid.getAttribute('data-pricing-api');
+    var swPage = swGrid.getAttribute('data-pricing-page');
+    var swStr = function (v) { return typeof v === 'string' && v.length > 0 && v.length < 200 ? v : null; };
+    var swEl = function (tag, cls, text) {
+      var el = document.createElement(tag);
+      if (cls) el.className = cls;
+      if (text) el.textContent = text;
+      return el;
+    };
+    var swArrow = function () {
+      var NS = 'http://www.w3.org/2000/svg';
+      var svg = document.createElementNS(NS, 'svg');
+      svg.setAttribute('class', 'icon icon-sm');
+      svg.setAttribute('aria-hidden', 'true');
+      var use = document.createElementNS(NS, 'use');
+      use.setAttribute('href', '#i-arrow-right');
+      svg.appendChild(use);
+      return svg;
+    };
+    // The big number, its unit, and one line under it; null when the price is not one we can draw.
+    var swPrice = function (price) {
+      if (!price || typeof price !== 'object') return null;
+      if (price.free) return swStr(price.text) ? { big: price.text, unit: '', sub: null } : null;
+      var m = price.monthly;
+      if (!m || typeof m !== 'object') return null;
+      if (price.perBay) {
+        var first = Array.isArray(m.tiers) && m.tiers[0];
+        if (!first || !swStr(first.text) || !swStr(m.text)) return null;
+        return { big: first.text, unit: '/bay/mo', sub: m.text };
+      }
+      if (!swStr(m.text)) return null;
+      var y = price.yearly;
+      return { big: m.text, unit: '/mo', sub: y && swStr(y.text) ? 'or ' + y.text + ' a year' : null };
+    };
+
+    if (swApi && swPage) {
+      fetch(swApi, { mode: 'cors', credentials: 'omit' })
+        .then(function (r) { return r.ok ? r.json() : null; })
+        .then(function (data) {
+          if (!data || !Array.isArray(data.plans)) return;
+          var groups = {};
+          (Array.isArray(data.groups) ? data.groups : []).forEach(function (g) {
+            if (g && swStr(g.id) && swStr(g.name)) groups[g.id] = g.name;
+          });
+          var cards = [];
+          data.plans.forEach(function (plan) {
+            if (!plan || plan.comingLater) return;
+            var name = swStr(plan.name);
+            var id = swStr(plan.id);
+            var price = swPrice(plan.price);
+            if (!name || !id || !/^[a-z0-9_-]+$/.test(id) || !price) return;
+
+            var li = swEl('li', 'sw-card');
+            if (groups[plan.group]) li.appendChild(swEl('span', 'sw-group', groups[plan.group]));
+            li.appendChild(swEl('h3', 'sw-name', name));
+            if (swStr(plan.pitch)) li.appendChild(swEl('p', 'sw-pitch', plan.pitch));
+            var p = swEl('p', 'sw-price', price.big);
+            if (price.unit) p.appendChild(swEl('span', null, price.unit));
+            li.appendChild(p);
+            if (price.sub) li.appendChild(swEl('p', 'sw-sub', price.sub));
+            var a = swEl('a', 'link-arrow', 'Plan details ');
+            a.href = swPage + '#plan-' + id;
+            a.setAttribute('aria-label', name + ' plan details');
+            a.appendChild(swArrow());
+            li.appendChild(a);
+            cards.push(li);
+          });
+          if (!cards.length) return;
+          cards.forEach(function (li) { swGrid.appendChild(li); });
+          swGrid.hidden = false;
+        })
+        .catch(function () { /* blocked or offline: the button to the pricing page stays */ });
+    }
+  }
+
   /* --- Pay-option switch on the Membership plan cards ---------------------
      Month to month / 12-month commitment / 12 months prepaid. Every amount is
      already in the page (generated); this only chooses which one shows. Without
