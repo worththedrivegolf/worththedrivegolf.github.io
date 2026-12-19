@@ -389,7 +389,7 @@ p { max-width: var(--measure); }
 .brand-link img { height: 44px; width: auto; }
 
 .site-nav { display: none; margin-inline-start: auto; }
-.site-nav ul { display: flex; gap: clamp(18px, 2vw, 32px); list-style: none; margin: 0; padding: 0; }
+.site-nav ul { display: flex; gap: clamp(14px, 1.35vw, 20px); list-style: none; margin: 0; padding: 0; }
 .site-nav a {
   font-family: var(--font-display);
   font-size: 0.8125rem;
@@ -1739,7 +1739,12 @@ html:not(.no-js) .plans[data-mode="pif"] .pm-monthly { display: none; }
 .site-nav a, .header-phone { white-space: nowrap; }
 @media (min-width: 1025px) and (max-width: 1359px) {
   .header-phone { display: none; }
-  .site-nav ul { gap: clamp(14px, 1.5vw, 24px); }
+  .site-nav ul { gap: clamp(14px, 1.5vw, 20px); }
+}
+/* One more link (Software): on a small laptop the two buttons use their short labels, so the whole menu still fits. */
+@media (min-width: 1025px) and (max-width: 1199px) {
+  .header-actions .lbl-full  { display: none; }
+  .header-actions .lbl-short { display: inline; }
 }
 
 /* ===== WTD software plans (home page, AD-140) =============================
