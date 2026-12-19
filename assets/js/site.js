@@ -216,6 +216,10 @@
         .then(function (r) { return r.ok ? r.json() : null; })
         .then(function (data) {
           if (!data || !Array.isArray(data.plans)) return;
+          // The "in development" note goes away only on an explicit installerReady: true.
+          if (data.installerReady === true) {
+            document.querySelectorAll('[data-sw-dev]').forEach(function (el) { el.hidden = true; });
+          }
           var groups = {};
           (Array.isArray(data.groups) ? data.groups : []).forEach(function (g) {
             if (g && swStr(g.id) && swStr(g.name)) groups[g.id] = g.name;

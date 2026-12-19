@@ -717,7 +717,8 @@
      Nothing about a plan is written here: names, words and prices come from
      urls.softwarePricingApi at runtime (site.js "WTD software plans"). Until
      that answers (no JS, offline, a changed shape) the grid stays hidden and
-     the button to the pricing page is the whole section. Never a competitor's
+     the in-development note and the button to the pricing page are the whole
+     section. Never a competitor's
      name; never the Studio's membership prices or its Founders Club. -->
 <section class="band band-paper" id="wtd-software">
   <div class="container">
@@ -727,10 +728,22 @@
       <p class="lead" style="margin-top:var(--s3)">Worth the Drive makes its own golf stats and league software. Put it on your own simulator at home, or give it to the golfers at your studio's bays.</p>
     </div>
 
+    <!-- Shown by default, because that is the truth today. site.js hides it only
+         when the pricing JSON says installerReady: true, so a failed call can
+         never claim the software is ready. -->
+    <div class="notice sw-dev" data-sw-dev>
+      <svg class="icon icon-lg icon-green" aria-hidden="true"><use href="#i-clock"></use></svg>
+      <p><b>In development.</b> The WTD installer is not available to download yet. Plans and prices are shown ahead of launch. Interested? Email <a href="mailto:info@worththedrivegolf.com?subject=WTD%20software%20waiting%20list" style="color:var(--green-deep);font-weight:600">info@worththedrivegolf.com</a> and we will put you on the waiting list.</p>
+    </div>
+
     <ul class="sw-grid" data-wtd-software data-pricing-api="https://leagues.worththedrivegolf.com/api/public/pricing" data-pricing-page="https://leagues.worththedrivegolf.com/pricing" aria-label="WTD software plans" hidden></ul>
 
     <div class="actions" style="margin-top:var(--s4)">
       <a class="btn btn-primary" href="https://leagues.worththedrivegolf.com/pricing">See WTD software plans</a>
+      <a class="btn btn-ghost-dark" href="mailto:info@worththedrivegolf.com?subject=WTD%20software%20waiting%20list" data-sw-dev>
+        <svg class="icon icon-sm" aria-hidden="true"><use href="#i-mail"></use></svg>
+        Join the waiting list
+      </a>
     </div>
     <p class="fine" style="margin-top:var(--s2)">WTD software plans are for your own simulator or studio. They are separate from Studio memberships and the Founders Club.</p>
   </div>
